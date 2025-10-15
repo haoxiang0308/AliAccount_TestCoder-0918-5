@@ -1,1 +1,15 @@
-(an empty response - no build artifacts, dependencies, or temp files detected in the changes, only a source file `.r` was added)
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
