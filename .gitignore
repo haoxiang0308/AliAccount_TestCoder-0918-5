@@ -1,21 +1,28 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
+# Docker related
+Dockerfile.go-app
 
 # Dependencies
+node_modules/
 .venv/
 venv/
-node_modules/
+__pycache__/
+*.egg-info/
 dist/
 build/
 target/
 .gradle/
-.mypy_cache/
-.pytest_cache/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
 # Logs and temp files
 *.log
@@ -26,13 +33,14 @@ target/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 
@@ -40,6 +48,22 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+.tox/
+.coverage
+htmlcov/
 
 # Compressed files
 *.zip
