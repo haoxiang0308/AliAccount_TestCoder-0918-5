@@ -1,33 +1,9 @@
 ```
-# Elixir specific ignores
-*.beam
-*.ez
-.erlang.cookie
-.eunit
-.rebar
-.rebar3
-_build/
-deps/
-
-# Dependencies
-node_modules/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
+#Temp files
 *.tmp
+*.temp
+tmp.*
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
+#Perl files
+*.pl
 ```
