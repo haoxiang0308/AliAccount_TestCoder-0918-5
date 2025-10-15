@@ -1,37 +1,57 @@
 ```
-# Configuration files
-*.xml
+# Compiled and build artifacts
+*.js.map
+*.min.js
+*.bundle.js
 
-# Environment and temporary files
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-*.tmp
-*.log
+.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies and build artifacts
-node_modules/
-venv/
-.venv/
+# Build outputs
+dist/
+build/
+coverage/
+htmlcov/
+target/
+.gradle/
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# System files
-.DS_Store
-Thumbs.db
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/modules/
+*.sublime-workspace
 
 # Compressed files
 *.zip
@@ -56,4 +76,8 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
 ```
