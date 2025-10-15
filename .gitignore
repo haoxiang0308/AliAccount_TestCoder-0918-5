@@ -1,25 +1,37 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.out
+# VBA specific ignores
+*.frx
+*.ctl
+*.vbw
+*.vbp
+*.scc
+*.cache
+*.user
+*.userosscache
+*.suo
+*.userprefs
 
-# Dependencies
-build/
-
-# Logs and temp files
-*.log
+# General ignores
 *.tmp
+*.log
 *.swp
+*~
+.DS_Store
+Thumbs.db
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Backup files
+*.bak
+*.backup
+*.old
 ```
