@@ -1,12 +1,17 @@
 ```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfvars.json
-*.backup/
-*.lock.hcl
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+zig-*/
 
 # Logs and temp files
 *.log
@@ -21,8 +26,4 @@
 # Editors
 .vscode/
 .idea/
-
-# OS
-.DS_Store
-Thumbs.db
 ```
