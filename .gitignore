@@ -1,4 +1,35 @@
-```
-# GraphQL schema
-schema.graphql
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.python-version
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Build and dist
+dist/
+build/
+*.egg-info/
+.eggs/
 ```
