@@ -1,1 +1,38 @@
-(empty)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+
+# Dependencies
+vendor/bundle/
+.bundle/
+.ruby-version
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+*.cov
+*.profraw
+*.profdata
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
