@@ -1,5 +1,6 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
 *.exe
@@ -9,12 +10,12 @@
 *.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
+venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
+node_modules/
 dist/
 build/
 target/
