@@ -1,9 +1,1 @@
-```
-# R-specific ignores
-.Rproj.user/
-.Rhistory
-.Rdata
-*.RData
-*.rds
-*.Rds
-```
+Nothing should be ignored based on the provided file changes. The added file `get_date_time.ps1` is a PowerShell script file, which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
