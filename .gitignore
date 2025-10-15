@@ -1,15 +1,5 @@
-```
-# Ansible artifacts
-*.retry
-*.log
+(focus-input-directive-8493.vue is a source file, so no ignores needed)
 
-# Temporary files
-*.tmp
-*.swp
-*.swo
+```vue
 
-# Environment files
-.env
-.env.local
-*.env.*
 ```
