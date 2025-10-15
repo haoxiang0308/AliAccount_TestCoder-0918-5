@@ -1,12 +1,14 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.class
 *.pyc
 __pycache__/
-*.swiftmodule
-*.swiftdoc
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.class
+*.out
 
 # Dependencies
 node_modules/
@@ -14,12 +16,13 @@ venv/
 .venv/
 .env
 .env.local
-.env.*
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
