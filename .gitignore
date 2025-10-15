@@ -1,37 +1,28 @@
 ```
-# VBA specific ignores
-*.frx
-*.ctl
-*.vbw
-*.vbp
-*.scc
-*.cache
-*.user
-*.userosscache
-*.suo
-*.userprefs
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.backup/
+*.lock.hcl
 
-# General ignores
-*.tmp
+# Logs and temp files
 *.log
+*.tmp
 *.swp
-*~
-.DS_Store
-Thumbs.db
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Backup files
-*.bak
-*.backup
-*.old
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
 ```
