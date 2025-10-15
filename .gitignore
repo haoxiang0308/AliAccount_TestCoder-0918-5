@@ -1,15 +1,33 @@
-```
-# Ansible artifacts
-*.retry
-*.log
+```rust
+# Compiled and build artifacts
+*.rs.bk
+*.rlib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
 
-# Temporary files
+# Dependencies
+target/
+vendor/
+
+# Logs and temp files
+*.log
 *.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Rust-specific
+Cargo.lock
 ```
