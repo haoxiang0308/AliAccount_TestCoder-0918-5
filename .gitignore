@@ -1,4 +1,4 @@
 ```
-# GraphQL schema
-schema.graphql
+# Configuration files
+app-config-*.xml
 ```
