@@ -1,1 +1,24 @@
-(an empty response - no build artifacts, dependencies, or temp files detected in the changes, only a source file `.r` was added)
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Dependencies
+ebin/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
