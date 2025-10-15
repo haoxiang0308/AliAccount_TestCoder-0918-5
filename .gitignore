@@ -1,1 +1,26 @@
-Nothing should be ignored since the added files are both Python source files (.py) which are source code and not build artifacts, dependencies, or temporary files.
+```
+# Lua build artifacts and temporary files
+*.luac
+.luac
+*.tmp
+*.temp
+
+# Environment and configuration
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Dependency directories (if any Lua package managers are used)
+.busted/
+.luacheckrc
+```
