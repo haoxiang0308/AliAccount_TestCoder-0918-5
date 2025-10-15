@@ -1,9 +1,25 @@
 ```
-#Temp files
-*.tmp
-*.temp
-tmp.*
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-#Perl files
-*.pl
+# Dependencies
+target/
+.libs/
+
+# Editors
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
