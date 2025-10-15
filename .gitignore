@@ -1,1 +1,24 @@
-Nothing should be ignored based on the provided file changes. The added file `get_date_time.ps1` is a PowerShell script file, which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# XML files (likely build artifacts or temporary files)
+*.xml
+
+# Common temporary and build artifacts
+*.tmp
+*.temp
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
