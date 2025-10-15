@@ -1,9 +1,1 @@
-```
-# R-specific ignores
-.Rproj.user/
-.Rhistory
-.Rdata
-*.RData
-*.rds
-*.Rds
-```
+(current_time.ps1 is a PowerShell script file, which is a source code file, so no .gitignore rules needed)
