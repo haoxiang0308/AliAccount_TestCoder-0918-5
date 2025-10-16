@@ -1,51 +1,10 @@
 ```
-# PHP specific
-*.php~
-*.php.bak
-*.php.swp
+# R plots and generated images
+Rplots.pdf
+*.png
 
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-vendor/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-build/
-dist/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*.bak
-*.backup
-
-# Environment
-.env
-.env.local
-.env.*
-.env.bak
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
+# R specific
+.Rhistory
+.RData
+.Rproj.user/
 ```
