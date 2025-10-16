@@ -1,33 +1,12 @@
-```rust
-# Compiled and build artifacts
-*.rs.bk
-*.rlib
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
+```
+# Build system
+Makefile_*
 
-# Dependencies
-target/
-vendor/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
 *.swp
 *.swo
 
-# Rust-specific
-Cargo.lock
+# Logs
+*.log
 ```
