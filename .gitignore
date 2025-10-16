@@ -1,45 +1,15 @@
 ```
-# Dependencies
-node_modules/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Build artifacts
-dist/
-build/
+# Assembly build artifacts
 *.o
 *.obj
 *.out
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Testing
-.mypy_cache/
-.pytest_cache/
-
-# OS
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 ```
