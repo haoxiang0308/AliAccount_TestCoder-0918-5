@@ -1,1 +1,13 @@
-(todo_GgGf2n.md is a markdown file, which is a source/config file, so nothing should be ignored)
+```
+# Compiled and build artifacts
+*.pp
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
