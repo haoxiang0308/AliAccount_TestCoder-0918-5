@@ -1,22 +1,21 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.out
+# PHP compiled files
+*.php~
 
-# Dependencies
-.crystal/
-lib/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.swp
+*.swo
 
-# Editors
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
