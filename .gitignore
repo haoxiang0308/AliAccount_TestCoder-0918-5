@@ -1,9 +1,1 @@
-```
-# R-specific ignores
-.Rproj.user/
-.Rhistory
-.Rdata
-*.RData
-*.rds
-*.Rds
-```
+Nothing should be ignored based on the provided file changes. The added files ('evhtw9hsx7.py', 'random_name.txt') are source/config files that should be tracked in version control.
