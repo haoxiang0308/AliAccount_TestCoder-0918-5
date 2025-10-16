@@ -1,10 +1,11 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js
-*.js.map
-*.tsbuildinfo
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Dependencies
+.venv/
+venv/
 node_modules/
 
 # Logs and temp files
@@ -15,38 +16,30 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
 # Coverage
+.coverage
 coverage/
 htmlcov/
-*.coverage
 
-# Distribution and build
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Distribution / build
 dist/
 build/
 target/
-out/
+.gradle/
 
-# Python artifacts (if present)
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Compiled files
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
@@ -71,23 +64,4 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Cache directories
-.cache/
-.mypy_cache/
-.pytest_cache/
-.nyc_output/
-coverage/
-
-# IDE specific
-.vs/
-.vscode/
-.idea/
-*.swp
-*.swo
-
 ```
