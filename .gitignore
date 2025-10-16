@@ -1,51 +1,53 @@
 ```
-# PHP specific
-*.php~
-*.php.bak
-*.php.swp
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-vendor/
-node_modules/
-venv/
-.venv/
+# Compiled Python files
+*.pyc
 __pycache__/
-*.egg-info/
-build/
-dist/
-target/
-.gradle/
 
-# Logs and temp files
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
 *.swo
-*.bak
-*.backup
 
-# Environment
-.env
-.env.local
-.env.*
-.env.bak
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
 
-# Editors
+# IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System
+# OS files
 .DS_Store
 Thumbs.db
+
+# Dependency directories
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.gradle/
 ```
