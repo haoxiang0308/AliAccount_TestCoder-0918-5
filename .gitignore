@@ -1,3 +1,12 @@
-Nothing should be ignored in this case, as the added file 'hello_world_abc123.html' is a source code file that should be tracked in version control. The change list contains only a source file (HTML file) and no build artifacts, dependencies, or temporary files that would require ignoring.
+```
+#Temp files
+*.tmp
+*.html.tmp
 
-Therefore, the output is empty.
+#System files
+.DS_Store
+Thumbs.db
+
+#Logs
+*.log
+```
