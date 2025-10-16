@@ -1,19 +1,14 @@
 ```
-# Configuration and test files
-*.yml
-*.yaml
+# Zig installation directory
+zig-install/
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Compressed files
+*.tar.xz
 
-# Logs
-*.log
-
-# Temporary files
+# Temporary and build files
 *.tmp
 *.temp
+*.log
 
 # Editor/IDE files
 .vscode/
@@ -21,27 +16,51 @@
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts
-dist/
-build/
-*.so
-*.dll
-*.exe
-*.out
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Common compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
