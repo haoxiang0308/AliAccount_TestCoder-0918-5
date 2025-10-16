@@ -1,17 +1,7 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
-
-# Dependencies
-.cabal-sandbox/
-cabal-dev/
-dist/
-dist-newstyle/
-.stack-work/
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
@@ -21,6 +11,38 @@ dist-newstyle/
 # Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Python
+*.pyo
+*.pyd
+.Python
+*.so
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pytest
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
 
 # System files
 .DS_Store
