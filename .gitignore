@@ -1,16 +1,14 @@
-```rust
+```
 # Compiled and build artifacts
-*.rs.bk
-*.rlib
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
+*.swiftmodule
+*.swiftdoc
+*.o
+*.obj
 
 # Dependencies
-target/
-vendor/
+Packages/
+.build/
+DerivedData/
 
 # Logs and temp files
 *.log
@@ -28,6 +26,7 @@ vendor/
 *.swp
 *.swo
 
-# Rust-specific
-Cargo.lock
+# System files
+.DS_Store
+Thumbs.db
 ```
