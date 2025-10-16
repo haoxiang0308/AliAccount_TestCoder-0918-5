@@ -1,53 +1,56 @@
 ```
-# Jenkins artifacts
-Jenkinsfile
-
-# Logs and temp files
-*.log
+#Temp files
 *.tmp
+*.temp
+*.ini
 
-# Environment
+#Logs
+*.log
+
+#Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
+#Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
 venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+.env
+pyvenv.cfg
+
+#Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+#Build artifacts
 dist/
 build/
 target/
-.gradle/
-
-# Compiled files
-*.pyc
-*.class
-*.o
+*.out
 *.exe
 *.dll
 *.so
 *.a
-*.obj
-*.out
+*.class
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+#Compressed files
 *.zip
 *.gz
 *.tar
@@ -70,4 +73,14 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+#Coverage
+coverage/
+htmlcov/
+.coverage
+
+#Cache
+.mypy_cache/
+.pytest_cache/
+.gradle/
 ```
