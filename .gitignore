@@ -1,1 +1,18 @@
-(square_func_9j2k4.fs is a source code file, so it should not be ignored)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executables
+max_finder
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
