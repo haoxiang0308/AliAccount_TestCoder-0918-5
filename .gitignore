@@ -1,28 +1,22 @@
 ```
-# R-specific files
-*.rds
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
-.Rapp.history
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Compiled and build artifacts
-*.o
-*.so
-*.dll
-*.dylib
+# Virtual environments
+venv/
+.venv/
+env/
 
-# Dependencies
-renv/
-packrat/
-
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
@@ -30,8 +24,20 @@ packrat/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Build directories
+dist/
+build/
+target/
 
 # System files
 .DS_Store
