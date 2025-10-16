@@ -1,28 +1,13 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.out
-
-# Dependencies
-*.adb
+# Temporary shell scripts
+*_*.sh
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Build directories
-build/
-dist/
-target/
 ```
