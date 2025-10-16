@@ -1,16 +1,20 @@
 ```
-# Configuration and deployment files
-*.yaml
-*.yml
+# Compiled files
+*.r
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # Dependencies
 node_modules/
@@ -19,27 +23,8 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-dist/
-build/
 target/
 .gradle/
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
