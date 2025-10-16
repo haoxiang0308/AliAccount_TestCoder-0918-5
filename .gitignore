@@ -1,12 +1,29 @@
 ```
-# Compiled and build artifacts
-*.html
+# Dependencies
+.dart_tool/
+.packages
 
-# Logs and temp files
-*.tmp
+# Build outputs
+build/
+*.apk
+*.aab
+*.app
+
+# Logs
 *.log
 
-# Editors
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
