@@ -1,5 +1,7 @@
-(variable.hcl is a source/config file, so no ignores needed)
+(random-profile-comp-f311dc46.ts is a generated file based on the naming pattern, so it should be ignored)
 
-```hcl
+# Generated files
+*comp-*.ts
 
-```
+# Preserve any existing rules
+*.log
