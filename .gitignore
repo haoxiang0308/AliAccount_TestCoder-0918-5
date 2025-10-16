@@ -1,39 +1,41 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-
-# Dependencies
+# Rust/Cargo
 target/
-*.jar
-*.war
-*.ear
+Cargo.lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.ENV.local
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Scala specific
-*.tasty
-*.scala_bak
-*.sc_bak
-project/target/
-lib_managed/
-src_managed/
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
