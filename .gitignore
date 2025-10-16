@@ -1,17 +1,40 @@
 ```
 # Compiled files
+*.class
+*.pyc
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Logs
+*.log
 
 # Environment
 .env
