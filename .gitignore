@@ -1,4 +1,29 @@
 ```
-# Configuration files
-app-config-*.xml
+# VBA files
+*.vba
+
+# Backup files
+*.bak
+*~
+*.tmp
+
+# Generated files
+*.bas
+*.frm
+*.cls
+*.vbs
+*.js
+*.ts
+
+# IDE specific
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# System files
+.DS_Store
+Thumbs.db
 ```
