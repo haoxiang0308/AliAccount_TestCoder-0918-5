@@ -1,1 +1,39 @@
-(todo_GgGf2n.md is a markdown file, which is a source/config file, so nothing should be ignored)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+target/
+*.jar
+*.war
+*.ear
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Scala specific
+*.tasty
+*.scala_bak
+*.sc_bak
+project/target/
+lib_managed/
+src_managed/
+```
