@@ -1,25 +1,4 @@
 ```
-# PowerShell related
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
-
-# Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS specific
-.DS_Store
-Thumbs.db
+*.html
 ```
