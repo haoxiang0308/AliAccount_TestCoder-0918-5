@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package profile;
+
+// Сообщение для представления профиля пользователя
+message Profile {
+  int32 id = 1;
+  string username = 2;
+  string email = 3;
+  string first_name = 4;
+  string last_name = 5;
+  int32 age = 6;
+  string bio = 7;
+}
+
+// Запрос для получения профиля по ID
+message GetProfileRequest {
+  int32 id = 1;
+}
+
+// Ответ с профилем
+message GetProfileResponse {
+  Profile profile = 1;
+  bool success = 2;
+  string message = 3;
+}
+
+// Определение сервиса
+service ProfileService {
+  rpc GetProfile (GetProfileRequest) returns (GetProfileResponse);
+}
