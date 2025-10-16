@@ -1,39 +1,31 @@
 ```
-# Script files
-*.sh
-
-# Temporary and generated files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.pyc
-__pycache__/
-
-# Build artifacts
-dist/
-build/
+# Compiled and build artifacts
 *.o
 *.obj
 *.out
+target/
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+Cargo.lock
+**/target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Rust-specific
+**/target/
+Cargo.lock
 ```
