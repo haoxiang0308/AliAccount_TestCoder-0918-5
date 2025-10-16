@@ -1,5 +1,29 @@
-(date-format.pipe.ts is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-```ts
+# Dependencies
+vendor/
+*.mod
+*.sum
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Go-specific
+*.test
+*.prof
 ```
