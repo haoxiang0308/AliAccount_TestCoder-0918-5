@@ -1,37 +1,76 @@
 ```
-# VBA specific ignores
-*.frx
-*.ctl
-*.vbw
-*.vbp
-*.scc
-*.cache
-*.user
-*.userosscache
-*.suo
-*.userprefs
-
-# General ignores
-*.tmp
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
 *.log
-*.swp
-*~
-.DS_Store
-Thumbs.db
 
-# Editor/IDE
+# Simulation and synthesis tools
+sim/
+syn/
+work/
+*.db
+*.log
+*.jou
+*.pb
+
+# Dependencies and build directories
+build/
+dist/
+target/
+*.so
+*.a
+*.dll
+*.exe
+
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# Environment
+# Environment and config
 .env
 .env.local
 *.env.*
 
-# Backup files
-*.bak
-*.backup
-*.old
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
