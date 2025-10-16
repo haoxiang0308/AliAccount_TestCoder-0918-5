@@ -1,9 +1,4 @@
 ```
-#Temp files
-*.tmp
-*.temp
-tmp.*
-
-#Perl files
-*.pl
+# Compiled and build artifacts
+*.ex
 ```
