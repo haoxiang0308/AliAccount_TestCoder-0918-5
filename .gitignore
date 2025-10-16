@@ -1,12 +1,15 @@
 ```
-# Database files
-*.db
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdo
+*.o
+*.obj
 
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Dependencies
+Pods/
+Carthage/
+build/
+DerivedData/
 
 # Logs and temp files
 *.log
@@ -16,13 +19,15 @@ __pycache__/
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 ```
