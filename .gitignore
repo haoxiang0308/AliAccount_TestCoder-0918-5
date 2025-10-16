@@ -1,4 +1,35 @@
 ```
+# Compiled and build artifacts
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+*.pdb
+*.dll.config
+*.exe.config
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
 *.tmp
-*.html
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
 ```
