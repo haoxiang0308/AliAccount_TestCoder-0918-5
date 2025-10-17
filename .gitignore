@@ -1,70 +1,25 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Protocol buffer files
+*.proto
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled protobuf files (if generated)
+*.pb.go
+*.py
+*.java
+*.js
+*.ts
+*.cpp
+*.h
+*.cs
+*.php
+*.rb
+*.objc
+*.swift
+*.dart
+*.rust
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python virtual environments
-venv/
-.venv/
-env/
-
-# Build artifacts
-dist/
+# Build artifacts (if any protobuf compilation occurs)
 build/
-*.egg-info/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+dist/
+target/
 ```
