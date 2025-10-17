@@ -1,19 +1,5 @@
 ```
-# Puppet-related ignores
-*.pp.bak
-*.rb.bak
-.rpmsave
-.rpmnew
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
+#Temp files
+*.tmp
+tmp*/
 ```
