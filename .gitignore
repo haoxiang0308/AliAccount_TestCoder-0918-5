@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+Nothing should be ignored in this case, as the added files (HelloWorld.jsx and test_t76brvdsrvo.test.js) are source code files that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding to .gitignore.
