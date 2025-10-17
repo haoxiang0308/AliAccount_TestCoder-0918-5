@@ -1,23 +1,15 @@
 ```
 # Compiled and build artifacts
-*.class
-*.o
-*.obj
-
-# Dependencies
-lib/
-target/
-build/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
 *.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
