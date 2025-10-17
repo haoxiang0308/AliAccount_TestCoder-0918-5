@@ -1,13 +1,32 @@
 ```
-# Temporary shell scripts
-*_*.sh
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Logs and temp files
-*.tmp
-*.log
+# Tests
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
 # Environment
+.venv/
+venv/
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
 ```
