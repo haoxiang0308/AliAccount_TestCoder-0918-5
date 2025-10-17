@@ -1,45 +1,5 @@
-```
-# Compiled files
-*.class
+(dot_product.f is a source file, so no .gitignore rules needed)
 
-# Dependencies
-lib/
-libs/
-jars/
+```text
 
-# Build artifacts
-target/
-build/
-dist/
-out/
-
-# IDE files
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Temporary files
-*.tmp
-*.temp
-*.swp
-*~
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
 ```
