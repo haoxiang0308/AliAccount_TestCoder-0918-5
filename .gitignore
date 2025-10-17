@@ -1,1 +1,149 @@
-Nothing should be ignored since only a Perl source file (.pl) was added, which is a source code file.
+```
+# Kubernetes/Docker related
+*.yaml
+*.yml
+
+# If this is a Kubernetes project with potential build artifacts
+dist/
+build/
+target/
+
+# Common temp files
+*.tmp
+*.log
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Node.js (if applicable)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+src/
+dist/
+build/
+node_modules/
+*.tsbuildinfo
+next-env.d.ts
+
+# Java (if applicable)
+*.class
+*.jar
+*.war
+*.ear
+*.tar.gz
+target/
+.gradle/
+build/
+!src/main/
+!src/test/
+
+# Go (if applicable)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+vendor/
+
+# C/C++ (if applicable)
+*.o
+*.a
+*.obj
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.out
+*.ilk
+*.manifest
+*.res
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.stackdump
+*.d
+*.i
+*.ii
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+Icon?
+VolumeIcon.icns
+*.nib
+*~
+```
+
+Wait, let me reconsider this. The only file added is `nginx-deployment.yaml`, which is a Kubernetes configuration file. This doesn't indicate any build artifacts, dependencies, or temporary files that need to be ignored. It's just a YAML configuration file.
+
+(empty)
