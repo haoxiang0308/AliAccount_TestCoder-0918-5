@@ -1,10 +1,39 @@
 ```
-# PHP specific
-*.php~
-*.php.bak
-*.php.swp
+# Configuration files
+*.yml
+*.yaml
 
-# Compiled and build artifacts
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia/
+julia-*/
+
+# Build artifacts
+dist/
+build/
+target/
+*.pyc
+*.class
 *.o
 *.obj
 *.exe
@@ -13,39 +42,7 @@
 *.a
 *.out
 
-# Dependencies
-vendor/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-build/
-dist/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*.bak
-*.backup
-
-# Environment
-.env
-.env.local
-.env.*
-.env.bak
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
+# System files
 .DS_Store
 Thumbs.db
 ```
