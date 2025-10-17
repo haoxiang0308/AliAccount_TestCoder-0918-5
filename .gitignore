@@ -1,4 +1,8 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# Temporary files
+*.tmp
+*.temp
+
+# JSON response files
+*.json
 ```
