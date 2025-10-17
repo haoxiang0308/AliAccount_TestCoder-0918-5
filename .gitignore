@@ -1,46 +1,38 @@
 ```
-# Configuration and playbook files
-*.yml
-*.yaml
-
-# Ansible specific
-ansible/
-roles/
-*.retry
-*.log
-
-# Temporary and backup files
-*.tmp
-*.bak
-*.swp
-*~
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dylib
+*.dll
+*.exe
 *.out
 
-# Dependency directories
-node_modules/
-venv/
-.venv/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
