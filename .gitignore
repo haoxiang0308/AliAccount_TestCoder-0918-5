@@ -1,1 +1,12 @@
-Nothing should be ignored in this case, as only a Python source file (.py) was added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Shell script artifacts
+*.sh.swp
+*.sh.swo
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
