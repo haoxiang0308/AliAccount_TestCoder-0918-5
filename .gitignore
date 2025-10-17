@@ -1,14 +1,11 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+vendor/
 
 # Logs and temp files
 *.log
@@ -24,8 +21,19 @@ node_modules/
 .vscode/
 .idea/
 
-# Distribution and build directories
-dist/
-build/
-target/
+# Go-specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.test
+*.prof
+.cover
+coverage.out
+Godeps/
+bin/
+pkg/
+*.mod
+*.sum
 ```
