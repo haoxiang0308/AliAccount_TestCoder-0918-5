@@ -1,4 +1,33 @@
 ```
-# Configuration files
-*.hcl
+# Compiled Java classes
+*.class
+
+# JAR files
+*.jar
+
+# Dependencies
+lib/
+libs/
+jars/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
 ```
