@@ -1,1 +1,16 @@
-Nothing should be ignored based on the provided file changes. The added file 'RandomController12345.cs' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executables
+find_max
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Test result files
+*.txt
+```
