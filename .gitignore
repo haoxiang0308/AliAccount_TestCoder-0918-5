@@ -2,24 +2,30 @@
 # Compiled and build artifacts
 *.beam
 *.ez
-ebin/
-_build/
+*.plt
+*.dump
 
 # Dependencies
 deps/
-.hex/
+_build/
+cover/
+ebin/
 
-# Logs and temp files
-*.log
-*.tmp
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
 *.swp
+*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# Logs and temp files
+*.log
+*.tmp
+
+# Test coverage
+cover/
 ```
