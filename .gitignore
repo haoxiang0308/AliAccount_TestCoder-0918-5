@@ -1,1 +1,29 @@
-Nothing should be ignored based on the provided file changes. The added files ('evhtw9hsx7.py', 'random_name.txt') are source/config files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.ex
+compile_info_*.ex
+compiler_info_macro.ex
+final_compiler_macro.ex
+test_compiler_macro.ex
+example_usage.ex
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+```
