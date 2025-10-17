@@ -1,7 +1,4 @@
 ```
-# Build system
-Makefile_cpp_project_12345
-
 # Compiled and build artifacts
 *.o
 *.obj
@@ -10,14 +7,14 @@ Makefile_cpp_project_12345
 *.so
 *.a
 *.out
-build/
-dist/
 
 # Dependencies
-.venv/
-venv/
-__pycache__/
 node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
 target/
 .gradle/
 
@@ -44,13 +41,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
 
 # Compressed files
 *.zip
