@@ -1,24 +1,5 @@
-```
-# Shell script backup/temp files
-*~
-*.bak
-*.tmp
+(service-config-1.yaml is a config file, not a build artifact, dependency, or temp file - so no ignores needed)
 
-# Logs
-*.log
+```yaml
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
 ```
