@@ -1,11 +1,5 @@
-```
-# Script files
-*.sh
+(dot_product_subroutine.f is a source file, so no ignores needed)
 
-# Temporary files
-*.tmp
-*.swp
+```f90
 
-# Logs
-*.log
 ```
