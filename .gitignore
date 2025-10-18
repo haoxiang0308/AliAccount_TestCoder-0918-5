@@ -1,28 +1,31 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
-
-# Compiled/build artifacts
-*.o
-*.obj
-*.so
-*.dll
-*.dylib
-
 # Dependencies
-renv/
-packrat/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Logs and temp files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Editors
-.Rhistory
-.RData
-.Rbuildignore
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python specific
+.Python
+*.so
+*.egg-info/
+.coverage
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.tox/
 ```
