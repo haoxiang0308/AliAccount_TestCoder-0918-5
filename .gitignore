@@ -1,28 +1,69 @@
 ```
 # Compiled and build artifacts
-*.class
+*.pyc
+__pycache__/
 *.o
 *.obj
+*.out
 
 # Dependencies
-target/
-lib_managed/
-project/
-.mypy_cache/
-.pytest_cache/
+.venv/
+venv/
+pip-wheel-metadata/
+.tox/
+.coverage
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*~
 
-# Scala specific
-*.jar
-*.war
-*.class
+# OS generated files
 .DS_Store
+Thumbs.db
+
+# Python specific
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Coverage
+.coverage
+htmlcov/
+.coverage.*
+
+# Pytest
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
 ```
