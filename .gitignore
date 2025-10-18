@@ -1,41 +1,41 @@
 ```
 # Compiled files
-*.v
-
-# Backup and swap files
-*~
-*.bak
-*.swp
-*.swo
-
-# Log files
+*.csproj.user
+*.useros
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.exe
+*.dll
+*.nupkg
 *.log
-
-# Temporary files
+*.cache
 *.tmp
-*.temp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build artifacts
-build/
-dist/
-target/
+*.zip
+*.tar
+*.gz
+*.7z
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
+packages/
+bin/
+obj/
+out/
+.vs/
+.vscode/
+_ReSharper*/
+*.userprefs
+
+# Environment
+.env
+.env.local
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
 ```
