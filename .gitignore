@@ -1,41 +1,8 @@
 ```
-# Compiled files
-*.v
+# Temporary data files
+*.txt
+!*.txt
 
-# Backup and swap files
-*~
-*.bak
-*.swp
-*.swo
-
-# Log files
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build artifacts
-build/
-dist/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
+# The specific temp file
+user_data_*.txt
 ```
