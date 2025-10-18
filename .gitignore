@@ -1,53 +1,28 @@
 ```
-# R-specific ignores
-.Rproj.user/
-.Rhistory
-.Rdata
-*.RData
-*.rds
-*.Rds
-*.rda
-*.Rda
-*.cache/
-
-# Dependencies
-renv/
-packrat/
-
-# Compiled artifacts
-*.so
-*.o
-*.dll
-*.dylib
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
-*.temp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 
-# Coverage and testing
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
-*.cov
 
-# Build directories
-build/
-dist/
-target/
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
