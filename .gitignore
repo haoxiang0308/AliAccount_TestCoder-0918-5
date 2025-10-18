@@ -1,52 +1,46 @@
 ```
-# Temporary files
+# GraphQL files
+*.graphql
+
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+*.class
+*.so
+*.dll
+*.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Logs
-*.log
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 
-# Environment files
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 
-# Build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Node.js
-node_modules/
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Build directories
-build/
-dist/
-target/
-
-# Compression files
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -69,21 +63,4 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Testing
-.coverage
-coverage/
-htmlcov/
-.pytest_cache/
-.mypy_cache/
-
-# Gradle
-.gradle/
-
-# Makefiles temporary
-makefile_*
 ```
