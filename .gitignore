@@ -1,18 +1,15 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.mod
-*.smod
-*.a
-*.so
-*.dll
-*.exe
 
 # Dependencies
-dist/
-build/
-*.out
+target/
+lib_managed/
+project/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
@@ -23,27 +20,9 @@ build/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-
-# Fortran specific
-*.f90~
-*.F90~
-*.for~
-*.f~
-*.F~
+# Scala specific
+*.jar
+*.war
+*.class
+.DS_Store
 ```
