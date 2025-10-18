@@ -1,19 +1,26 @@
 ```
-# Backup files
-*.backup_*
-*.bak
-*.old
-*.orig
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.out
 
-# Temporary files
-*.tmp
-*.temp
-*~
+# Dependencies
+build/
+dist/
 
-# Shell script backups
-*.sh.backup_*
-backup_*.sh
-
-# Log files
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
