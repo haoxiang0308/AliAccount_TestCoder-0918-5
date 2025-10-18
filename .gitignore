@@ -1,32 +1,5 @@
-```powershell
-# PowerShell modules and dependencies
-Modules/
-Modules/**/
-
-# Compiled/Generated PowerShell files
-*.psm1~
-*.psd1~
-*.pssc~
-*.psrc~
-*.cdxml~
-
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+```
+# Temporary user data files
+user_data_*.txt
+user_config_*.toml
 ```
