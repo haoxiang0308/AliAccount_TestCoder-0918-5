@@ -1,0 +1,5 @@
+This is a sample text file.
+This file contains some sample words.
+The words in this file will be counted.
+Some words appear multiple times in the file.
+This is for testing the word counting script.
