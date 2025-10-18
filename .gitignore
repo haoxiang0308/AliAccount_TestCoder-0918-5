@@ -1,29 +1,29 @@
 ```
-# VBA/Excel related temp files
+*.pyc
+__pycache__/
 *.tmp
 *.log
-
-# Editor/IDE files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage and test files
-.coverage
 coverage/
 htmlcov/
-
-# Compressed files
+.coverage
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+node_modules/
+.venv/
+venv/
+target/
+.gradle/
 *.zip
 *.gz
 *.tar
