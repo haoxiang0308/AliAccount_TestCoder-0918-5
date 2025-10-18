@@ -1,1 +1,4 @@
-Nothing should be ignored - the added files are Julia source code files (.jl) which are source files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.cr
+```
