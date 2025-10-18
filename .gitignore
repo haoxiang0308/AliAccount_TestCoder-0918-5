@@ -2,36 +2,26 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.hi
+*.chi
+*.chs
 
 # Dependencies
-vendor/
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
-*.test
-*.prof
+# System files
+.DS_Store
+Thumbs.db
 ```
