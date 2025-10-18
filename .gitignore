@@ -1,24 +1,46 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
+*.pyc
+__pycache__/
 
 # Dependencies
-cpan/
-lib/
+.venv/
+venv/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.dist-info/
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
 ```
