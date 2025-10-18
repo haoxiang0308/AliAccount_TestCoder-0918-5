@@ -1,10 +1,1 @@
-```
-# Elixir compiled files
-*.beam
-
-# Temporary compilation files
-compile_info_*.ex
-
-# Test files
-test_compile_info.exs
-```
+Nothing should be ignored based on the provided file changes. The added file 'gpsow90stehn.py' is a source code file and should not be added to .gitignore.
