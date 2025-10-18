@@ -1,4 +1,7 @@
 ```
-# XML files
-*.xml
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_program
 ```
