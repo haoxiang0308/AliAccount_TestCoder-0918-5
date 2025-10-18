@@ -1,0 +1,53 @@
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+target/
+lib/
+project/target/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Scala specific
+*.jar
+*.war
+*.class
+lib_managed/
+src_managed/
+target/
+.bsp/
+metals.sbt
+project/project/
+```
