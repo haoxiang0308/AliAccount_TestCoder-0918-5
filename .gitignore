@@ -1,28 +1,5 @@
-```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
+(filterStrings.kt is a source file, so no ignores needed)
 
-# Compiled/build artifacts
-*.o
-*.obj
-*.so
-*.dll
-*.dylib
+```kotlin
 
-# Dependencies
-renv/
-packrat/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.Rhistory
-.RData
-.Rbuildignore
 ```
