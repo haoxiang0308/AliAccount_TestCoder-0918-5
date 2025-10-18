@@ -1,10 +1,4 @@
 ```
-# Elixir compiled files
-*.beam
-
-# Temporary compilation files
-compile_info_*.ex
-
-# Test files
-test_compile_info.exs
+# Compiled and build artifacts
+*.ml
 ```
