@@ -1,5 +1,42 @@
-(nodejs-deployment.yaml is a configuration file, not a build artifact, dependency, or temp file - so no ignores needed)
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-```yaml
+# Virtual environments
+venv/
+.venv/
+env/
 
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
