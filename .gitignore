@@ -1,32 +1,23 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
+# R-specific ignores
+*.Rproj.user/
+.Rhistory
+.RData
+.Rproj
 
 # Dependencies
-*.jar
-lib/
-target/
+renv/library/
+renv/staging/
+
+# Compiled artifacts
+*.so
+*.o
+*.dll
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
 
 # Editors
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# OS
-.DS_Store
-Thumbs.db
+.Rproj.user/
 ```
