@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added file `lp5xl2rkh5b97jyn.lua` appears to be a Lua source code file, which should not be ignored.
+```
+# Temporary and generated files
+*.tmp
+*.temp
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Database/query files (if generated)
+*.sql
+```
