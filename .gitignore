@@ -1,41 +1,31 @@
 ```
-# Compiled files
-*.v
-
-# Backup and swap files
-*~
-*.bak
-*.swp
-*.swo
-
-# Log files
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build artifacts
-build/
-dist/
-target/
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+bin/
+obj/
 
 # Dependencies
+packages/
+lib/
 node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vs/
+.vshost/
+.ReSharper/
+.vscode/
+
+# OS generated files
+Thumbs.db
+.DS_Store
 ```
