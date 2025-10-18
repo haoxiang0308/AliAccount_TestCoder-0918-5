@@ -1,0 +1,80 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17 -O2
+
+# Source directory
+SRC_DIR = src
+
+# Build directory
+BUILD_DIR = build
+
+# Test directory
+TEST_DIR = test
+
+# Main source file (change this to match your main file)
+MAIN_SRC = $(SRC_DIR)/main.cpp
+
+# Object files (add your source files here)
+SOURCES = $(wildcard $(SRC_DIR)/*.cpp)
+OBJECTS = $(SOURCES:$(SRC_DIR)/%.cpp=$(BUILD_DIR)/%.o)
+
+# Executable name
+TARGET = app
+
+# Test executable name
+TEST_TARGET = test_app
+
+# Default target
+.PHONY: all
+all: build
+
+# Build target
+.PHONY: build
+build: $(BUILD_DIR)/$(TARGET)
+
+$(BUILD_DIR)/$(TARGET): $(OBJECTS)
+	@mkdir -p $(BUILD_DIR)
+	$(CXX) $(OBJECTS) -o $@
+	@echo "Build completed: $@"
+
+$(BUILD_DIR)/%.o: $(SRC_DIR)/%.cpp
+	@mkdir -p $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+.PHONY: test
+test: build_test run_test
+
+.PHONY: build_test
+build_test:
+	@mkdir -p $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) $(wildcard $(TEST_DIR)/*.cpp) -o $(BUILD_DIR)/$(TEST_TARGET)
+	@echo "Test build completed: $(BUILD_DIR)/$(TEST_TARGET)"
+
+.PHONY: run_test
+run_test:
+	@echo "Running tests..."
+	@if [ -f "$(BUILD_DIR)/$(TEST_TARGET)" ]; then \
+		$(BUILD_DIR)/$(TEST_TARGET); \
+	else \
+		echo "No test executable found. Run 'make build_test' first."; \
+	fi
+
+# Clean target
+.PHONY: clean
+clean:
+	rm -rf $(BUILD_DIR)
+	@echo "Clean completed"
+
+# Help target
+.PHONY: help
+help:
+	@echo "Available targets:"
+	@echo "  build - Compile the project"
+	@echo "  test  - Build and run tests"
+	@echo "  clean - Remove build artifacts"
+	@echo "  help  - Show this help message"
