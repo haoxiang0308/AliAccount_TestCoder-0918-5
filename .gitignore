@@ -1,41 +1,26 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.aar
-*.so
-*.dll
-*.exe
+*.beam
+*.app
+*.appup
+*.rel
 
 # Dependencies
-.gradle/
-build/
-app/build/
-target/
+deps/
+_build/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.iml
-*.iws
-*.ipr
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Kotlin specific
-*.kotlin_metadata
-*.kotlin_built
 ```
