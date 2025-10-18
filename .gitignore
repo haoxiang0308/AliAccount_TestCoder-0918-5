@@ -1,14 +1,26 @@
 ```
-# VBA specific ignores
-*.vba~
+# Compiled Haskell files
+*.hi
+*.o
 
-# Backup files
-*~
+# Haskell build artifacts
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
 
-# Temporary files
-*.tmp
-*.temp
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
