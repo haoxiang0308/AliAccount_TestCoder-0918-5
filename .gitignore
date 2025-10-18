@@ -1,4 +1,19 @@
 ```
-# API response files
-api_response.json
+# Backup files
+*.backup_*
+*.bak
+*.old
+*.orig
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Shell script backups
+*.sh.backup_*
+backup_*.sh
+
+# Log files
+*.log
 ```
