@@ -1,18 +1,27 @@
 ```
+# Puppet related
+*.pp.bak
+*.pp~
+
 # Compiled and build artifacts
+*.pyc
+__pycache__/
+*.class
 *.o
 *.obj
-*.mod
-*.smod
-*.a
-*.so
-*.dll
 *.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-dist/
-build/
-*.out
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -23,27 +32,22 @@ build/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
+# Build directories
+dist/
+build/
+target/
+.gradle/
 
-# Fortran specific
-*.f90~
-*.F90~
-*.for~
-*.f~
-*.F~
+# Cache directories
+.mypy_cache/
+.pytest_cache/
 ```
