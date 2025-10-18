@@ -1,1 +1,4 @@
-(api_script.py and bepqgl9ffs.py are both Python source files, which are not build artifacts, dependencies, or temporary files - they are source code that should be tracked in git, so no .gitignore rules are needed)
+```
+# GraphQL operation files
+*_*.graphql
+```
