@@ -1,11 +1,4 @@
 ```
-# Script files
-*.sh
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
+# VBA specific
+*.vba
 ```
