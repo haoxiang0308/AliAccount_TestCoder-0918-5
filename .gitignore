@@ -1,31 +1,36 @@
 ```
+# Rust-specific ignores
+target/
+Cargo.lock
+
 # Dependencies
-node_modules/
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
 .env.local
-.env.
+.env.*
 
-# Package manager
-package-lock.json
-
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # OS generated files
 .DS_Store
 Thumbs.db
 
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 
-# Build outputs
-dist/
-build/
-target/
+# Cache directories
+.mypy_cache/
+.pytest_cache/
 ```

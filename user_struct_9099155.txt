@@ -1,0 +1,4 @@
+User {
+  name: "John Doe",
+  age: 30,
+}
