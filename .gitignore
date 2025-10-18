@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `jadxuxjzkx.py` is a Python source file that should be tracked in version control.
+```
+# XML files
+*.xml
+```
