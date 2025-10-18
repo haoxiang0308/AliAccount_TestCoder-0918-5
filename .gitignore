@@ -1,9 +1,11 @@
 ```
-# PowerShell session files
-*.ps1
-*.psc1
-*.psd1
-*.psm1
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
 
 # Logs and temp files
 *.log
@@ -13,13 +15,9 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
