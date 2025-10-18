@@ -1,2 +1,1 @@
-(filtered_data_*.py
-)
+Nothing should be ignored based on the provided file changes. The added files (form.html, y3MiOTcuiI.html) are HTML source files that should be tracked in version control.
