@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added file 'ancestry_relations.pl' appears to be a source code file (Prolog) that should be tracked in version control.
+```
+# Compiled files
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+\#*\#
+.DS_Store
+Thumbs.db
+```
