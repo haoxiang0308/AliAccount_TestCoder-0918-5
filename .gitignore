@@ -1,42 +1,43 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 *.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.auxlock
-*.xdv
-*.bcf
-*.run.xml
-*.out.ps
-*.out.pdf
 
-# Temporary files
-*.tmp
-*.temp
-*~
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Editor/IDE
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Distribution / build artifacts
+dist/
+build/
+target/
+.pytest_cache/
+.mypy_cache/
 
 # System files
 .DS_Store
