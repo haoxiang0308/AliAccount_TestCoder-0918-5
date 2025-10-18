@@ -1,0 +1,12 @@
+# Простое правило для компиляции программы на C
+CC = gcc
+CFLAGS = -Wall -g
+
+# Замените 'myprogram' на имя вашей программы
+myprogram: myprogram.c
+	$(CC) $(CFLAGS) -o myprogram myprogram.c
+
+clean:
+	rm -f myprogram
+
+.PHONY: clean
