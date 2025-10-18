@@ -1,17 +1,32 @@
-```
-# Compiled and build artifacts
-*.class
+```fsharp
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
 *.o
 *.obj
+*.a
+*.lib
+*.out
+
+# F# specific
+*.fsi
+*.fsx
+*.fsscript
+*.cache
+*.bak
 
 # Dependencies
-target/
-.gradle/
+packages/
+lib/
+bin/
+obj/
+out/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
@@ -21,4 +36,19 @@ target/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Temporary
+*.tmp
+*.temp
 ```
