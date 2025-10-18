@@ -1,24 +1,23 @@
 ```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
 # Dependencies
-node_modules/
+ebin/
+deps/
+_build/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor
+# Editors
 .vscode/
 .idea/
 
-# Build artifacts
-dist/
-build/
-*.js.map
-
-# Package manager
-package-lock.json
+# Erlang-specific
+erl_crash.dump
 ```
