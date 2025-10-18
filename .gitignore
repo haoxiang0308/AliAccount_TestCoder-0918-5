@@ -1,16 +1,10 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
+# Compiled files
+*.pp
 
 # Dependencies
-.nimble/
-nimcache/
+.julia/
+.julia-*/
 
 # Logs and temp files
 *.log
@@ -20,18 +14,4 @@ nimcache/
 # Editors
 .vscode/
 .idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
