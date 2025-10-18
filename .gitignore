@@ -1,1 +1,28 @@
-(index.js is a source file, so no .gitignore rules needed)
+```
+# SQL query files (if they contain sensitive data or are auto-generated)
+*.sql
+
+# If this is a database project, you might want to ignore other DB artifacts
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS files
+.DS_Store
+Thumbs.db
+```
