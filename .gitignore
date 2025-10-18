@@ -1,15 +1,32 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+
+# Dependencies
+*.jar
+lib/
+target/
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
 ```
