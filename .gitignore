@@ -1,15 +1,11 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-.env.local
-.env.
+# Compiled files
+*.beam
+*.app
+
+# Dependencies
+deps/
+_build/
 
 # Logs and temp files
 *.log
@@ -20,7 +16,8 @@ venv/
 .vscode/
 .idea/
 
-# OS
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
