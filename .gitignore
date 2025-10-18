@@ -1,39 +1,55 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile.swp
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-renv/
-packrat/
-
-# Compiled/Binary files
-*.so
-*.o
-*.a
-*.dll
-*.exe
-*.out
-
-# Editor/IDE files
-.Rproj.user/
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
+# Virtual environments
+venv/
+.venv/
+env/
 
 # Logs
 *.log
 
-# System files
-.DS_Store
-Thumbs.db
+# Temporary files
+*.tmp
+*.swp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+*.whl
+.Python
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
