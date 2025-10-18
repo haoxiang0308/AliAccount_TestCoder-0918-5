@@ -1,10 +1,41 @@
 ```
-# Terraform files
-*.tf
-*.tfstate
-*.tfvars
-.terraform/
+# PHP specific
+*.php~
+*.php.bak
+*.php.swp
 
-# Temporary/volatile files
-*$(date*
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+vendor/
+node_modules/
+composer.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
