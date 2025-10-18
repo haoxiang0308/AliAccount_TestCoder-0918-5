@@ -1,7 +1,4 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_program
+# GraphQL schema files are source code - don't ignore them
+# MAnyGanvdaW.graphql and schema.graphql should be versioned
 ```
