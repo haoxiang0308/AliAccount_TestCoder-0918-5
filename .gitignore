@@ -1,7 +1,1 @@
-```
-# R build artifacts and temporary files
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
-```
+Nothing should be ignored since the added file `find_email.pl` is a Perl source code file, which is a source file that should be tracked in version control.
