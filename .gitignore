@@ -1,23 +1,12 @@
 ```
-# Puppet related
-*.pp.bak
-*.rb.bak
-
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
+*.beam
 *.o
 *.obj
-*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+ebin/
+deps/
 
 # Logs and temp files
 *.log
@@ -28,22 +17,8 @@ venv/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.zip
-
-# Testing
-.pytest_cache/
-.mypy_cache/
+# Environment
+.env
+.env.local
+.env.*
 ```
