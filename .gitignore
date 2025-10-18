@@ -1,32 +1,23 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile.swp
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
 
 # Dependencies
-renv/
-packrat/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.stack-work/
 
-# Compiled/Binary files
-*.so
-*.o
-*.a
-*.dll
-*.exe
-*.out
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Editor/IDE files
-.Rproj.user/
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
 
 # System files
 .DS_Store
