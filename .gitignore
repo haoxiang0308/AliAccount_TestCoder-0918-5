@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes. The added file `jadxuxjzkx.py` is a Python source file that should be tracked in version control.
+```
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.rds
+*.RData
+
+# Images (not ignored as they appear to be output files)
+# scatter_plot_2487.png - keeping as it may be intentional output
+```
