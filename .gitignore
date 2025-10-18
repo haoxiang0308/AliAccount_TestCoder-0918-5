@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided file changes. The added file `lp5xl2rkh5b97jyn.lua` appears to be a Lua source code file, which should not be ignored.
+```
+# Compiled and build artifacts
+*.css
+!*.css
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
+dist/
+build/
+target/
+```
