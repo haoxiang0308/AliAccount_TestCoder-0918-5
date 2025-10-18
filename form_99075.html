@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        .form-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Simple Form</h2>
+        <form id="myForm">
+            <label for="inputField">Enter text:</label>
+            <input type="text" id="inputField" name="inputField" placeholder="Type something...">
+            <button type="button" onclick="handleSubmit()">Submit</button>
+        </form>
+    </div>
+
+    <script>
+        function handleSubmit() {
+            const inputField = document.getElementById('inputField');
+            if (inputField.value.trim() !== '') {
+                alert('You entered: ' + inputField.value);
+            } else {
+                alert('Please enter some text');
+            }
+        }
+    </script>
+</body>
+</html>
