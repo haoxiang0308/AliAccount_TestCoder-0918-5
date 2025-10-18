@@ -1,1 +1,49 @@
-Nothing should be ignored based on the provided file changes. The added file `useCounter.jsx` is a source code file that should be tracked in version control.
+```kotlin
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.aar
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.gradle/
+build/
+dist/
+target/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Kotlin specific
+*.kotlin_metadata
+*.kotlin_built
+```
