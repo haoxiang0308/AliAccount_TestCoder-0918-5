@@ -1,28 +1,3 @@
-```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
+Nothing should be ignored in this case, as the added file `create_table.py` is a source code file that should be tracked in version control. The change list contains only a Python source file without any build artifacts, dependencies, or temporary files that would require ignoring.
 
-# Compiled/build artifacts
-*.o
-*.obj
-*.so
-*.dll
-*.dylib
-
-# Dependencies
-renv/
-packrat/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.Rhistory
-.RData
-.Rbuildignore
-```
+(empty output)
