@@ -1,1 +1,7 @@
-Nothing should be ignored - the added files are Julia source code files (.jl) which are source files that should be tracked in version control.
+```
+# Swap result files
+swap_result_*.txt
+
+# Swap template directory
+swap_template/
+```
