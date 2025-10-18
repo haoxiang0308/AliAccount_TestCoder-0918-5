@@ -1,32 +1,41 @@
-```
+```fsharp
 # Compiled and build artifacts
-*.class
-*.o
-*.obj
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.objdata
+*.sln.cache
+*.userprefs
 
 # Dependencies
-*.jar
-lib/
-target/
+paket-files/
+packages/
+bin/
+obj/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
+.vs/
+.vim/
+*.swp
+*.swo
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Build output
+Debug/
+Release/
 ```
