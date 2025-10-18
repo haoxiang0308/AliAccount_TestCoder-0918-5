@@ -1,3 +1,12 @@
-(postgres_connection_script.py and suqiofdjcz.py are both .py files which are source code files, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
 
-(empty — output nothing)
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
