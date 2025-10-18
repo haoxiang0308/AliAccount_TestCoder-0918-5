@@ -1,41 +1,4 @@
-```fsharp
-# Compiled and build artifacts
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.objdata
-*.sln.cache
-*.userprefs
-
-# Dependencies
-paket-files/
-packages/
-bin/
-obj/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vs/
-.vim/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Build output
-Debug/
-Release/
+```
+# Configuration files
+config_*.xml
 ```
