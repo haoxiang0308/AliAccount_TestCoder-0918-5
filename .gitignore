@@ -1,27 +1,74 @@
 ```
-# Compiled and build artifacts
-*.ex
-compile_info_*.ex
+# Kubernetes/OpenShift deployment files
+*.yaml
+*.yml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# If this is a Node.js project (based on deployment name)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Environment
+# Environment variables
 .env
 .env.local
 *.env.*
 
-# Editors
+# Logs
+*.log
+
+# IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Dependencies
-node_modules/
-.venv/
-venv/
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+coverage/
+htmlcov/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+
+# Python specific (if applicable)
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
 .mypy_cache/
 .pytest_cache/
+.hypothesis/
+
+# Java specific (if applicable)
+target/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
 ```
