@@ -1,14 +1,16 @@
 ```
 # Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
 *.pyc
 __pycache__/
 *.o
 *.obj
-*.class
-*.exe
-*.dll
 *.so
-*.a
+*.dll
+*.exe
 *.out
 
 # Dependencies
@@ -19,11 +21,10 @@ venv/
 .env.local
 .env.*
 
-# Build directories
-dist/
-build/
-target/
+# Gradle
 .gradle/
+build/
+dist/
 
 # Logs and temp files
 *.log
@@ -34,7 +35,7 @@ target/
 .vscode/
 .idea/
 
-# System files
+# System
 .DS_Store
 Thumbs.db
 
@@ -43,31 +44,25 @@ coverage/
 htmlcov/
 .coverage
 
-# Python specific
-.mypy_cache/
-.pytest_cache/
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.hprof
+hs_err_pid*
+
+# Kotlin
+*.kotlin_metadata
+*.kotlin_built
 ```
