@@ -1,24 +1,26 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Dependencies
-ebin/
-deps/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
+# Generated .gitignore for Thrift files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.st
+*.thrift.csharp
+*.thrift.go
+*.thrift.d
+*.thrift.dart
+*.thrift.js
+*.thrift.lua
+*.thrift.php
+*.thrift.py
+*.thrift.rb
+*.thrift.rs
+*.thrift.swift
+*.thrift.ts
 ```
