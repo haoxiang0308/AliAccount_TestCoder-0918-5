@@ -1,14 +1,4 @@
 ```
-# VBA specific ignores
-*.vba~
-
-# Backup files
-*~
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
+# Configuration files
+*.xml
 ```
