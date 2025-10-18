@@ -1,49 +1,14 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.a
-*.so
-*.dll
-*.exe
+# VBA specific ignores
+*.vba~
 
-# Dependencies
-dist/
-build/
-*.out
+# Backup files
+*~
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-
-# Fortran specific
-*.f90~
-*.F90~
-*.for~
-*.f~
-*.F~
+# Logs
+*.log
 ```
