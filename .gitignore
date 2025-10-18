@@ -1,46 +1,4 @@
 ```
-*.class
-*.jar
-*.war
-*.ear
-*.apk
-*.aar
-
-# Gradle
-.gradle/
-build/
-
-# Android
-*.dex
-*.so
-*.dylib
-*.dll
-
-# Kotlin
-*.kotlin_metadata
-
-# IDE
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# Temp files
-*.tmp
-*.temp
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# System
-.DS_Store
-Thumbs.db
+# Thrift generated files
+*.thrift
 ```
