@@ -1,19 +1,11 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.out
-
-# Dependencies
-build/
-dist/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
 *.swp
+*.log
 
 # Editors
 .vscode/
@@ -22,5 +14,71 @@ dist/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Caching
+.mypy_cache/
+.pytest_cache/
+.cache/
+target/
+.gradle/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+MANIFEST
 ```
