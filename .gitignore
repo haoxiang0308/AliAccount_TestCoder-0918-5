@@ -1,11 +1,4 @@
 ```
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-*.rds
-*.RData
-
-# Images (not ignored as they appear to be output files)
-# scatter_plot_2487.png - keeping as it may be intentional output
+# Temporary shell scripts
+*.sh
 ```
