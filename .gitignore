@@ -1,0 +1,7 @@
+```
+# R build artifacts and temporary files
+*.Rproj.user/
+.Rhistory
+.RData
+.Rproj
+```
