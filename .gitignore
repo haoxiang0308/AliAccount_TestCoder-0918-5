@@ -1,64 +1,13 @@
 ```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.scala_class
-*.sbt
-project/
-target/
-
-# Dependencies
-lib_managed/
-project/project/
-dist/
-build/
-
-# Editors
-.vscode/
-.idea/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+temp_*
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System
-.DS_Store
-Thumbs.db
-
-# Compression
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.env.*
 ```
