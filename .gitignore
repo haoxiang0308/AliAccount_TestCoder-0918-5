@@ -1,24 +1,2 @@
-```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.ts.map
-
-# Dependencies
-node_modules/
-
-# Editors
-.vscode/
-.idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(filtered_data_*.py
+)
