@@ -1,17 +1,31 @@
 ```
-# Compiled files
-*.pp
-
 # Dependencies
-.julia/
-.julia-*/
+node_modules/
 
-# Logs and temp files
+# Environment
+.env
+.env.local
+.env.
+
+# Package manager
+package-lock.json
+
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Editors
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
+
+# Build outputs
+dist/
+build/
+target/
 ```
