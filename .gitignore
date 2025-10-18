@@ -1,9 +1,1 @@
-```
-#Temp files
-*.tmp
-*.temp
-tmp.*
-
-#XML temp files
-tmp.*.xml
-```
+(index.js is a source file, so no .gitignore rules needed)
