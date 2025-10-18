@@ -1,1 +1,41 @@
-Nothing should be ignored since the added files are both Python source files (.py) which are source code files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.vcd
+*.vvp
+*.bin
+*.out
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+lib/
+deps/
+build/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
