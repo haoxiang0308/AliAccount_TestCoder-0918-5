@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The added file 'lhxt4xdt4m.py' is a source code file and should not be ignored.
+```
+# Temp files
+*.tmp
+tmp.*
+
+# TypeScript build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+dist/
+build/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/
+.yarn-cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
