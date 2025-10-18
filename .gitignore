@@ -1,5 +1,4 @@
-```
-# Configuration files
-*.yml
-*.yaml
+```xml
+# XML files
+*.xml
 ```
