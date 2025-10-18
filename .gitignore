@@ -1,49 +1,57 @@
 ```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.smod
-*.a
 *.so
+*.a
 *.dll
 *.exe
+*.out
 
 # Dependencies
+node_modules/
 dist/
 build/
-*.out
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-
-# Fortran specific
-*.f90~
-*.F90~
-*.for~
-*.f~
-*.F~
+# System
+.DS_Store
+Thumbs.db
 ```
