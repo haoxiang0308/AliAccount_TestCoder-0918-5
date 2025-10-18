@@ -1,4 +1,33 @@
-```
-# CI/CD
-.github/workflows/
+```julia
+# Julia-specific ignores
+*.jl~
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies and build directories
+.julia/
+build/
+dist/
+*.so
+*.dylib
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
