@@ -1,1 +1,19 @@
-Nothing should be ignored based on the provided file changes. The added file 'lhxt4xdt4m.py' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.exe
+
+# Dependencies
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+```
