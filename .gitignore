@@ -1,24 +1,22 @@
 ```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.ts.map
+# Dart/Flutter
+.dart_tool/
+.packages
+*.dart.js
+*.dart.js.map
+*.native.js
+*.native.js.map
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.local-plugins/
 
 # Dependencies
-node_modules/
-
-# Editors
-.vscode/
-.idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+pubspec.lock
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 ```
