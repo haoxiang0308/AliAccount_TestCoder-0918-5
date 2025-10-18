@@ -1,24 +1,3 @@
-```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.ts.map
+(random_66481.groovy is a source code file, so it should not be ignored)
 
-# Dependencies
-node_modules/
-
-# Editors
-.vscode/
-.idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(empty)
