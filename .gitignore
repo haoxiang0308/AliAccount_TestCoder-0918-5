@@ -1,1 +1,1 @@
-(index.js is a source file, so no .gitignore rules needed)
+Nothing should be ignored based on the provided file changes. The added file 'factorial_random_name.rb' is a source code file that should be tracked in version control.
