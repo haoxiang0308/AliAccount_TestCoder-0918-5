@@ -1,1 +1,6 @@
-(index.js is a source file, so no .gitignore rules needed)
+```
+# Perl temporary files
+*.pl
+!*.pl
+.pl
+```
