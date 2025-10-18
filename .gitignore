@@ -1,4 +1,36 @@
 ```
-# Compiled and build artifacts
-*.v
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.out
+
+# Dependencies and build artifacts
+mex/
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System files
+.DS_Store
+Thumbs.db
 ```
