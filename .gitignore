@@ -1,33 +1,5 @@
-```
-# Compiled and build artifacts
-*.css
-!*.css
+(nodejs-deployment.yaml is a configuration file, not a build artifact, dependency, or temp file - so no ignores needed)
 
-# Temp files
-*.tmp
-*.temp
+```yaml
 
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build directories
-dist/
-build/
-target/
 ```
