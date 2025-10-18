@@ -1,40 +1,63 @@
 ```
-# OCaml compiled files
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
 *.exe
+*.dll
+*.so
+*.a
 *.out
 
-# OCaml build artifacts
-_build/
-_dbuild/
-*.native
-*.byte
-
 # Dependencies
-.opam/
-esy.lock/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
-# Editor/IDE
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System
+# System files
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-
 # Coverage
-_coverage/
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
-
-Wait, let me reconsider - the files added are `.ml` files (OCaml source files), which are source code and should not be ignored. Looking at the change list again, there are only source files (.ml) and no build artifacts, dependencies, or temp files.
-
-(empty - output nothing)
