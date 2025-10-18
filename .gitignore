@@ -1,5 +1,4 @@
-(nodejs-deployment.yaml is a configuration file, not a build artifact, dependency, or temp file - so no ignores needed)
-
-```yaml
-
+```
+# MATLAB/Octave
+*.m~
 ```
