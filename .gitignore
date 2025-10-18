@@ -1,37 +1,42 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Build artifacts
 *.o
 *.obj
-*.class
-*.exe
-*.dll
-*.so
 *.a
+*.so
+*.dylib
+*.dll
+*.exe
 *.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Build directories
-dist/
+# Xcode/Swift build files
+*.swiftmodule
+*.swiftdoc
+*.dSYM/
 build/
-target/
-*.log
-*.tmp
-*.swp
+.derivedData/
 
-# Editors
+# Dependencies
+Pods/
+Carthage/
+.swiftPM/
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
