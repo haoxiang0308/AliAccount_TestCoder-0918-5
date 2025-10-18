@@ -1,39 +1,32 @@
-```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile.swp
+```powershell
+# PowerShell modules and dependencies
+Modules/
+Modules/**/
 
-# Dependencies
-renv/
-packrat/
+# Compiled/Generated PowerShell files
+*.psm1~
+*.psd1~
+*.pssc~
+*.psrc~
+*.cdxml~
 
-# Compiled/Binary files
-*.so
-*.o
-*.a
-*.dll
-*.exe
-*.out
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Editor/IDE files
-.Rproj.user/
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
-
-# Logs
-*.log
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
