@@ -1,53 +1,46 @@
 ```
-# Puppet related
-*.pp.bak
-*.pp~
-
-# Compiled and build artifacts
-*.pyc
-__pycache__/
 *.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.jar
+*.war
+*.ear
+*.apk
+*.aar
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Gradle
+.gradle/
+build/
+
+# Android
+*.dex
+*.so
+*.dylib
+*.dll
+
+# Kotlin
+*.kotlin_metadata
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Temp files
+*.tmp
+*.temp
+*.log
+
+# Environment
 .env
 .env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+.env.*
 
 # Coverage
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
+# System
+.DS_Store
+Thumbs.db
 ```
