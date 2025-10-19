@@ -1,1 +1,46 @@
-(index.js is a source file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
+*.tmp
+
+# Simulation and synthesis outputs
+*.bin
+*.bit
+*.mif
+*.hex
+*.svi
+
+# Tool-specific files
+*.str
+*.map
+*.srr
+*.pad
+*.par
+*.twr
+*.drc
+
+# Common temp files
+*.tmp
+*.bak
+*.old
+*~
+
+# Simulation waveforms and databases
+*.wdb
+*.scs
+*.dsn
+*.db
+
+# IDE/editor files
+.vim/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+**/logs/
+```
