@@ -1,33 +1,44 @@
 ```
-# LaTeX build artifacts
-*.aux
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Model files (if they are build artifacts)
+*.model
+model_*.py
+
+# Virtual environments
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.dvi
-*.ps
-*.pdf
-*.synctex.gz
 
-# Temp files
+# Temporary files
 *.tmp
-*.temp
 *.swp
-*.swo
 
-# LaTeX editor files
-*.fdb_latexmk
-*.fls
-*.xdv
+# Editors
+.vscode/
+.idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
 ```
