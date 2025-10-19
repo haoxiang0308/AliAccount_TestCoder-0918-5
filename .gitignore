@@ -1,49 +1,50 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.out
-
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+node_modules/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Package manager
+package-lock.json
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Editors
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Build artifacts
+# Build outputs
 dist/
 build/
 target/
-*.exe
-*.dll
-*.so
-*.a
+*.out
 
-# Archives
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -62,8 +63,5 @@ target/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+
 ```
