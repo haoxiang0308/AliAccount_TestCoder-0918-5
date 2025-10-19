@@ -1,1 +1,22 @@
-(variable_83729.hcl is a source/config file, so no ignores needed)
+```
+# Compiled files
+*.pp
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
