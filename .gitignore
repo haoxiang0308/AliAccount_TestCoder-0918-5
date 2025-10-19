@@ -1,11 +1,17 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.tsbuildinfo
-*.js.map
-*.ts.map
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.o
+*.obj
+*.out
 
 # Dependencies
-node_modules/
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -15,15 +21,20 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage and test reports
+# Coverage and testing
+.coverage
 coverage/
 htmlcov/
-*.coverage
-.nyc_output/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
