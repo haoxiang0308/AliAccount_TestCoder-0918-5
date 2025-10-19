@@ -1,26 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Executables
+find_max
 
-# Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
+*.txt
 ```
