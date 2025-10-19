@@ -1,36 +1,25 @@
 ```
-# OCaml compiled files
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.exe
-*.out
+# Lua temporary files
+*.lua~
 
-# OCaml build artifacts
-_dbuild/
-*.native
-*.byte
+# General temp files
+*.tmp
+*.temp
 
-# Dependencies
-.opam/
-esy.lock/
+# Logs
+*.log
 
-# Editor/IDE
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System
+# System files
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
