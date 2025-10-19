@@ -1,1 +1,37 @@
-Nothing should be ignored based on the provided file changes. The added file `task_list_yJWE.md` is a markdown source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.obj
+
+# Dependencies
+.opam/
+.dune/
+_build/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```
