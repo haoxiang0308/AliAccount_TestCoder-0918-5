@@ -1,40 +1,40 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.scala
+*.sbt
+project/
+target/
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Dependencies
+lib_managed/
+project/project/
+.sbt/
+.sbt.boot/
 
-# Logs
+# Editors
+.idea/
+.vscode/
+
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
+# System
+.DS_Store
+Thumbs.db
 ```
