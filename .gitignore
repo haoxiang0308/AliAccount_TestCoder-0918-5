@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.ex
-```
+Nothing needs to be ignored in this case. The change list contains only a single Julia source file (.jl) which is a source code file and should not be ignored.
