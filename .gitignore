@@ -1,33 +1,27 @@
-```julia
-# Julia-specific ignores
-*.jl~
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies and build directories
-.julia/
-build/
-dist/
-*.so
-*.dylib
-*.dll
-
-# Logs and temp files
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
 .DS_Store
-Thumbs.db
 ```
