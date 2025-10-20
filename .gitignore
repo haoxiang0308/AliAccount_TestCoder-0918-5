@@ -1,46 +1,19 @@
 ```
-# Compiled Python files
+# Compiled and build artifacts
 *.pyc
 __pycache__/
 
-# Django specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-*.db
+# Logs and temp files
 *.log
-*.pot
-*.mo
-.DS_Store
-Thumbs.db
+*.tmp
+*.swp
 
-# Dependencies
-venv/
-.venv/
-env/
-.ENV/
-env.bak/
-venv.bak/
+# Environment
+.env
+.env.local
+*.env.*
 
-# Logs
-*.log
-
-# Local development settings
-*.local
-.settings/
-
-# Database
-*.sqlite3
-*.sqlite3-journal
-
-# IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
 ```
