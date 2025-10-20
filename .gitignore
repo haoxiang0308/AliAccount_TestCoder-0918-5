@@ -1,7 +1,35 @@
 ```
-# Zig installation
-zig-install/
+# OCaml compiled files
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
 
-# Compressed files
-*.tar.xz
+# OCaml build artifacts
+_dbuild/
+_build/
+*.native
+*.byte
+
+# Dependencies
+.opam/
+esy.lock/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
