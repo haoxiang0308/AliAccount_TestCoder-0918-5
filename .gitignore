@@ -1,12 +1,1 @@
-```
-# Puppet/ERB compiled templates
-*.erb
-*.epp
-*.pp
-
-# Temporary Puppet files
-*.tmp
-
-# Log files
-*.log
-```
+(empty)
