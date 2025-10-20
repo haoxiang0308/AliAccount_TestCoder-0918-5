@@ -4,7 +4,7 @@ import string
 import shutil
 
 # Read the original VBA macro
-with open('format_excel_macro.vba', 'r') as f:
+with open('format_excel_macro.bas', 'r') as f:
     vba_content = f.read()
 
 # Generate a random name for the new VBA file
