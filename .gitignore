@@ -1,37 +1,49 @@
 ```
-# Generated .gitignore for Dart project
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Compiled files
-*.dart.js
-*.js
-*.map
-
-# Dependencies
-.pub/
-.packages
-
-# Build outputs
-build/
-dist/
-
-# IDE files
-.idea/
-.vscode/
-*.iml
-*.ipr
-*.iws
-
-# Environment
-.env
-.env.local
-*.env.*
+# Virtual environments
+venv/
+.venv/
+env/
 
 # Logs
 *.log
 
-# Temp files
+# Temporary files
 *.tmp
-*.temp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
 ```
