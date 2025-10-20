@@ -1,40 +1,46 @@
 ```
-# Compiled and build artifacts
-*.nimble
-*.nims
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Temporary and generated Python files
+*.pyo
+*.pyd
 *.so
-*.dll
-*.exe
-*.o
-*.obj
-*.out
+*.egg-info/
 
-# Dependencies
-.nimble/
-nimcache/
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# Coverage and testing
+# Coverage reports
 .coverage
 coverage/
 htmlcov/
 
-# OS generated files
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Distribution artifacts
+dist/
+build/
+*.egg
+*.whl
+
+# System files
 .DS_Store
 Thumbs.db
 ```
