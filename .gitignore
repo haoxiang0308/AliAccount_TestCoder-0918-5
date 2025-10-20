@@ -1,7 +1,10 @@
 ```
-# Executable files
-swap_and_save
+#Temp files
+*.m
+*.tmp
+*.swp
+*.swo
 
-# Output files
-swap_output_*.txt
+#Logs
+*.log
 ```
