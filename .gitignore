@@ -1,7 +1,8 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Temporary/perl-specific files
+*.pl~
+*.plx~
+perl-*
 
 # Logs and temp files
 *.log
@@ -16,29 +17,8 @@
 # Editors
 .vscode/
 .idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts
-dist/
-build/
-target/
-*.so
-*.dll
-*.exe
-*.out
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+*.swp
+*.swo
 
 # System files
 .DS_Store
