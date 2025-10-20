@@ -1,44 +1,56 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.exe
-
-# Dependencies
-build/
-dist/
+*.pl~
+*.plx~
+*.plx
+*.pl.bak
+*.bak
 
 # Logs and temp files
-*.log
 *.tmp
+*.log
 *.swp
+*.swo
 
-# Editors
-.vscode/
-.idea/
+# Backup and temp files
+*~
+*.bak
+*.old
+*.orig
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
+# Perl-specific
+blib/
+pm_to_blib
+*.bs
+*.o
 *.so
+*.dll
+*.a
+*.obj
+*.out
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.nyc_output/
+*.gcda
+*.gcno
 
 # Compressed files
 *.zip
