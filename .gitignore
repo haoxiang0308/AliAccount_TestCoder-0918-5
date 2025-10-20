@@ -1,4 +1,18 @@
 ```
-# Prolog/Logic programming
-*.pl~
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
