@@ -1,38 +1,48 @@
 ```
-# Temporary files
-*.tmp
-*.temp
+# Compiled and build artifacts
+*.js.map
+*.min.js
+dist/
+build/
 
-# Logs
+# Dependencies
+node_modules/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies
-node_modules/
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
 venv/
 .venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.noserc
 .pytest_cache/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+.mypy_cache/
 
 # Compressed files
 *.zip
