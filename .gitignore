@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file `graphql_mutation_create_user.graphql` is a source code file that should be tracked in version control.
+(user_schema.graphql is a source file, so no ignores needed)
+
+```graphql
+
+```
