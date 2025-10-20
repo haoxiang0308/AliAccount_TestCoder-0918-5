@@ -1,48 +1,56 @@
 ```
-# Build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# Kubernetes/YAML deployment files
+*.yaml
+*.yml
+
+# Environment and config
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 
 # Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
 dist/
 build/
 target/
-.gradle/
-
-# Editors/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System
-.DS_Store
-Thumbs.db
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compression
 *.zip
 *.gz
 *.tar
