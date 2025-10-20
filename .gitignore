@@ -1,23 +1,6 @@
 ```
 # Compiled files
-*.beam
-*.app
-
-# Dependencies
-deps/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+*.o
+*.obj
+*.out
 ```
