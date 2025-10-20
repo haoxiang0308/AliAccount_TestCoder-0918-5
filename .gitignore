@@ -1,7 +1,35 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
+# Lua build artifacts and dependencies
+*.luac
+.luac
+lua/
+?.lua
+
+# If using LuaRocks
+luarocks/
+*.rockspec
+build/
+
+# Common temp files
+*.tmp
+*.swp
+*~
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
+*.swm
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
