@@ -1,26 +1,15 @@
 ```
-# Compiled Haskell files
-*.hi
+# Compiled and build artifacts
 *.o
-
-# Haskell build artifacts
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-
-# IDE/Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
+*.obj
+*.out
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Editors
+.vscode/
+.idea/
 ```
