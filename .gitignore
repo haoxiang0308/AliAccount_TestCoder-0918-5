@@ -1,5 +1,56 @@
-(filterStrings.kt is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.m
+*.o
+*.obj
+*.out
 
-```kotlin
+# Dependencies
+.julia/
+.julia-*/
+.zig/
+.zig-*/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Node
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV
+
+# Build directories
+build/
+dist/
+target/
+.DS_Store
+Thumbs.db
 ```
