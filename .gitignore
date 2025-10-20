@@ -1,24 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.exe
+(book.xml is a source/config file, not a build artifact, dependency, or temp file - no ignores needed)
 
-# Dependencies
-build/
-dist/
+```gitignore
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
