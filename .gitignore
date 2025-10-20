@@ -1,3 +1,1 @@
-(random_66481.groovy is a source code file, so it should not be ignored)
-
-(empty)
+Nothing should be ignored since the added files are TypeScript source files (.ts) which are source code files and should be tracked in version control.
