@@ -1,32 +1,18 @@
-```fsharp
-# Build artifacts
-*.dll
-*.exe
-*.pdb
-*.so
-*.dylib
+```
+# Compiled and build artifacts
 *.o
 *.obj
-*.a
-*.lib
 *.out
 
-# F# specific
-*.fsi
-*.fsx
-*.fsscript
-*.cache
-*.bak
-
 # Dependencies
-packages/
-lib/
-bin/
-obj/
-out/
+venv/
+.venv/
+__pycache__/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -36,19 +22,14 @@ out/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Temporary
-*.tmp
-*.temp
+# Build directories
+build/
+dist/
+target/
 ```
