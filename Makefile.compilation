@@ -1,0 +1,17 @@
+# Простое правило для компиляции C-программы
+CC = gcc
+CFLAGS = -Wall -Wextra -std=c99
+
+# Целевая программа
+TARGET = myprogram
+SOURCE = main.c
+
+# Правило компиляции
+$(TARGET): $(SOURCE)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SOURCE)
+
+# Правило для очистки
+clean:
+	rm -f $(TARGET)
+
+.PHONY: clean
