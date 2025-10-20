@@ -1,4 +1,27 @@
-```xml
-# XML files
-*.xml
+```
+# Puppet-related compiled files
+*.pp_compiled
+*.rb_compiled
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
