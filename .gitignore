@@ -1,14 +1,12 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.hi
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.ts.map
 
 # Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
-.stack-work/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -18,16 +16,14 @@ dist-newstyle/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build artifacts
-cabal.project.local
-cabal.project.freeze
-stack.yaml.lock
+# Build outputs
+dist/
+build/
+out/
 ```
