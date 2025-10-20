@@ -1,74 +1,40 @@
 ```
-# Kubernetes/OpenShift deployment files
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.class
+*.groovy.class
 
-# If this is a Node.js project (based on deployment name)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Dependencies
+.gradle/
+build/
 
-# Environment variables
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Build artifacts
-dist/
-build/
+# Coverage
 coverage/
 htmlcov/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.obj
+.coverage
 
-# Python specific (if applicable)
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-.mypy_cache/
-.pytest_cache/
-.hypothesis/
+*.so
 
-# Java specific (if applicable)
-target/
-.gradle/
-*.class
-*.jar
-*.war
-*.ear
+# System
 .DS_Store
+Thumbs.db
 ```
