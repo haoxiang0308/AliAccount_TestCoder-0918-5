@@ -1,31 +1,4 @@
 ```
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.
-
-# Package manager
-package-lock.json
-
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Build outputs
-dist/
-build/
-target/
+# Generated from detected file changes
+*.json
 ```
