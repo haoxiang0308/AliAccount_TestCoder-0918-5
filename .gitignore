@@ -1,51 +1,42 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
-*.bin
-*.hex
-*.vcd
-*.vvp
-*.fst
-*.ghw
-*.log
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-env.bak/
-venv.bak/
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
 *.swp
 *.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build directories
-build/
-dist/
-target/
-out/
+# System files
 .DS_Store
 Thumbs.db
 
