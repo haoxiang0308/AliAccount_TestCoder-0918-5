@@ -1,25 +1,24 @@
 ```
-# Compiled files
-*.mex*
+# Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
 
-# MATLAB/Octave
-*.mat
-*.fig
+# Dependencies
+target/
+build/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Dependencies and build
-mexw*
-*.m~
-*~
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
 ```
-
-Wait, I need to reconsider this. The files `e6lhkgdB4X.m` and `linear_solver.m` appear to be MATLAB/Octave source files, not build artifacts. Since these are source code files (.m extensions), they should not be ignored. The list contains only source files and no build artifacts, dependencies, or temporary files.
-
-(empty — output nothing)
