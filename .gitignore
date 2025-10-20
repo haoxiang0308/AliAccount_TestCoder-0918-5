@@ -1,49 +1,37 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.mod
-*.smod
-*.a
-*.so
-*.dll
-*.exe
+*.out
 
 # Dependencies
-dist/
+.gradle/
 build/
-*.out
+dist/
+target/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-
-# Fortran specific
-*.f90~
-*.F90~
-*.for~
-*.f~
-*.F~
+# Network response files (generated)
+network_response_*.kt
 ```
