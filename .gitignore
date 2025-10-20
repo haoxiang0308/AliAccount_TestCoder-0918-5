@@ -1,4 +1,22 @@
-```toml
-# Configuration file
-f63cb35ce9486c25.toml
+```
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.st
+*.thrift.csharp
+*.thrift.go
+*.thrift.d
+*.thrift.py
+*.thrift.lua
+*.thrift.erl
+*.thrift.rs
+gen-*/
 ```
