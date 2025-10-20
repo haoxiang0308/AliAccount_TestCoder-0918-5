@@ -1,23 +1,30 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Dependencies
-ebin/
-deps/
-_build/
+# Testing
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Erlang-specific
-erl_crash.dump
+# Logs
+*.log
+
+# Temp files
+*.tmp
 ```
