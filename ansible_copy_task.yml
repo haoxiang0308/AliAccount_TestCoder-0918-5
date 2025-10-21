@@ -1,0 +1,17 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Generate random filename
+      set_fact:
+        random_filename: "{{ 'file_' + (100000 | random | string) + '.txt' }}"
+    
+    - name: Copy source file with random name
+      copy:
+        src: source_file.txt
+        dest: "{{ random_filename }}"
+      register: copy_result
+    
+    - name: Display the name of the copied file
+      debug:
+        msg: "File copied to {{ copy_result.dest }}"
