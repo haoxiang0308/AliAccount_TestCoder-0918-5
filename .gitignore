@@ -1,8 +1,6 @@
-```
-# VBA/Basic files
-*.bas
-
-# Compiled files
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
 *.exe
@@ -10,60 +8,36 @@
 *.so
 *.a
 *.out
-
-# Dependencies
-node_modules/
-venv/
+*.beam
+*.erl
+#Dependencies
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+venv/
+node_modules/
 target/
 .gradle/
-
-# Editor/IDE files
-.vscode/
-.idea/
+.julia/
+.julia-*/
+.zig/
+#Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
+*.cache
+#Environment
 .env
 .env.local
-*.env.*
-
-# Logs
-*.log
-
-# Coverage
+.env.*
+#Editors
+.vscode/
+.idea/
+#System files
+.DS_Store
+Thumbs.db
+#Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-```
+.mypy_cache/
+.pytest_cache/
