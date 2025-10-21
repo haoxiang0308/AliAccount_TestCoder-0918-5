@@ -30,22 +30,17 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-dist/
-build/
-target/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
 
 #Dependencies
 node_modules/
 venv/
 .venv/
-julia-*/
-zig*/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
 .gradle/
 
 #Editors and IDEs
@@ -60,3 +55,8 @@ zig*/
 .env
 .env.local
 .env.*
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
