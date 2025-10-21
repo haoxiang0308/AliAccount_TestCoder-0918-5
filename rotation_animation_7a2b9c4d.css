@@ -1,0 +1,51 @@
+/* CSS Animation for Rotation */
+
+/* Define the rotation animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Apply the rotation animation to an element */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+}
+
+/* Alternative with different timing functions */
+.rotating-slow-start {
+  width: 100px;
+  height: 100px;
+  background-color: #e74c3c;
+  margin: 50px auto;
+  animation: rotate 3s ease-in-out infinite;
+}
+
+/* Fast rotation example */
+.rotating-fast {
+  width: 100px;
+  height: 100px;
+  background-color: #2ecc71;
+  margin: 50px auto;
+  animation: rotate 0.5s linear infinite;
+}
+
+/* Example of rotating only on hover */
+.rotating-hover {
+  width: 100px;
+  height: 100px;
+  background-color: #f39c12;
+  margin: 50px auto;
+  transition: transform 0.3s ease;
+}
+
+.rotating-hover:hover {
+  animation: rotate 1s linear infinite;
+}

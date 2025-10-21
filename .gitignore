@@ -8,10 +8,6 @@
 *.so
 *.a
 *.out
-*.log
-*.tmp
-*.swp
-*.swo
 *.zip
 *.gz
 *.tar
@@ -34,6 +30,10 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+*.log
+*.tmp
+*.swp
+*.swo
 
 #Dependencies
 node_modules/
@@ -60,7 +60,7 @@ target/
 .DS_Store
 Thumbs.db
 
-#Coverage and test reports
+#Coverage and test output
 coverage/
 htmlcov/
 .coverage
