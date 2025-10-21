@@ -2,11 +2,11 @@
 *.pyc
 *.class
 *.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
 *.log
 *.tmp
@@ -60,7 +60,7 @@ target/
 .DS_Store
 Thumbs.db
 
-#Coverage and test output
+#Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage

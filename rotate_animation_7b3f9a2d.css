@@ -1,0 +1,78 @@
+/* CSS Rotation Animation */
+
+/* Basic rotating element */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+}
+
+/* Alternative rotating element with different timing */
+.rotating-element-alt {
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  margin: 50px auto;
+  animation: rotate 4s ease-in-out infinite;
+}
+
+/* Keyframes for rotation animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Continuous rotation with cubic-bezier timing */
+.smooth-rotation {
+  width: 60px;
+  height: 60px;
+  background-color: #2ecc71;
+  margin: 50px auto;
+  animation: rotate 3s cubic-bezier(0.68, -0.55, 0.265, 1.55) infinite;
+}
+
+/* Rotating border effect */
+.rotating-border {
+  width: 120px;
+  height: 120px;
+  border: 5px solid #9b59b6;
+  border-radius: 50%;
+  margin: 50px auto;
+  animation: rotate 5s linear infinite;
+}
+
+/* Counter-rotating inner element */
+.counter-rotating-container {
+  width: 150px;
+  height: 150px;
+  border: 2px solid #34495e;
+  border-radius: 50%;
+  margin: 50px auto;
+  animation: rotate 8s linear infinite;
+}
+
+.counter-rotating-container .inner-element {
+  width: 50px;
+  height: 50px;
+  background-color: #f39c12;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: counter-rotate 4s linear infinite;
+}
+
+@keyframes counter-rotate {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(-360deg);
+  }
+}
