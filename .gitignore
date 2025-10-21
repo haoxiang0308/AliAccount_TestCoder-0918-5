@@ -1,58 +1,13 @@
-```
 # Compiled and build artifacts
 *.pyc
-__pycache__/
+*.class
 *.o
 *.obj
-*.class
 *.exe
 *.dll
 *.so
 *.a
 *.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -76,16 +31,32 @@ __pycache__/
 *.tar.xz
 *.tar.zst
 
-# MyPy
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
 .mypy_cache/
-
-# PyTest
 .pytest_cache/
+target/
+.gradle/
 
-# Solidity specific
-*.solc
-.sol~
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-# Random contract artifacts
-RandomContract_*.sol
-```
+# Environment files
+.env
+.env.local
+.env.*
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
