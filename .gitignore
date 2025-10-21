@@ -2,11 +2,11 @@
 *.pyc
 *.class
 *.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
 *.zip
 *.gz
@@ -30,15 +30,7 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-*.log
-*.tmp
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-.coverage
-coverage/
-htmlcov/
+
 #Dependencies
 node_modules/
 venv/
@@ -50,10 +42,22 @@ build/
 .pytest_cache/
 target/
 .gradle/
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
 #Environment files
 .env
 .env.local
 .env.*
+
 #Editors and IDEs
 .vscode/
 .idea/
+
+#System files
+.DS_Store
+Thumbs.db
