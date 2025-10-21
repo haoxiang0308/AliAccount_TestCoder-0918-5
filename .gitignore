@@ -1,60 +1,17 @@
-```
-# Zig build artifacts and dependencies
-zig-linux-x86_64-0.13.0/
-zig-*/
-*.tar.xz
-
-# Build directories
-build/
-dist/
-target/
-
-# Dependencies
-node_modules/
-vendor/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if present)
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Compiled files
+*.class
+*.o
 *.exe
 *.dll
 *.so
-*.dylib
-*.o
-*.obj
 *.a
-*.lib
-
-# Compressed files
+*.obj
+*.out
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -77,4 +34,33 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test output
+coverage/
+htmlcov/
+.coverage
