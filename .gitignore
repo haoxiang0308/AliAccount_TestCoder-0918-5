@@ -1,43 +1,66 @@
-```
-# Verilog/VHDL build artifacts
-*.vcd
-*.vvp
-*.blif
-*.eblif
-*.asc
-*.bin
-*.hex
-*.svf
-*.jed
-*.bit
-*.xsvf
-*.pcf
-*.sdc
-*.xdc
-*.tcl
-
-# Simulation and synthesis outputs
-sim/
-sim_build/
-build/
-dist/
-*.out
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
 *.obj
-
-# Temp files
-*.tmp
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
-*.bak
-*~
-
-# Editor files
-.vscode/
-.idea/
+*.tmp
 *.swp
 *.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Environment and config
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Environment files
 .env
 .env.local
 .env.*
-```
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
