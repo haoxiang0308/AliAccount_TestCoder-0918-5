@@ -1,54 +1,62 @@
-```
-# Compiled and build artifacts
-*.ex
-compile_info_*.ex
-
-# Dependencies
-deps/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+dist/
+build/
+target/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 coverage/
 htmlcov/
 .coverage
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
+#Dependencies
+node_modules/
+venv/
+.venv/
+julia-*/
+zig*/
+.gradle/
 
-# MyPy
-.mypy_cache/
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-# PyTest
-.pytest_cache/
-
-# Distribution / packaging
-.Python
-*.so
-.libs
-*.tar.gz
-*.whl
-*.egg-info/
-
-# System
-.DS_Store
-Thumbs.db
-```
+#Environment files
+.env
+.env.local
+.env.*
