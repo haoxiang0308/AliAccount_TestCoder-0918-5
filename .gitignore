@@ -1,46 +1,68 @@
-```
-# Compiled and build artifacts
-*.vcd
-*.fst
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
 *.tmp
-
-# Simulation and synthesis outputs
-*.bin
-*.bit
-*.mif
-*.hex
-*.svi
-
-# Tool-specific files
-*.str
-*.map
-*.srr
-*.pad
-*.par
-*.twr
-*.drc
-
-# Common temp files
-*.tmp
-*.bak
-*.old
-*~
-
-# Simulation waveforms and databases
-*.wdb
-*.scs
-*.dsn
-*.db
-
-# IDE/editor files
-.vim/
-.vscode/
-.idea/
 *.swp
 *.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Logs
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
 *.log
-**/logs/
-```
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
