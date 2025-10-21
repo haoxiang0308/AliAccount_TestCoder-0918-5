@@ -1,50 +1,6 @@
-```
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editor/IDE files
-.vscode/
-.idea/
-
-# Python
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-.env.local
-.pytest_cache/
-.mypy_cache/
-.coverage
-htmlcov/
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-dist/
-build/
-coverage/
-
-# Compiled files
+*.class
 *.o
 *.obj
 *.exe
@@ -52,8 +8,6 @@ coverage/
 *.so
 *.a
 *.out
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -76,9 +30,33 @@ coverage/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Build systems
+dist/
+build/
 target/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+julia-*/
+zig*/
 .gradle/
-*.class
-```
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
