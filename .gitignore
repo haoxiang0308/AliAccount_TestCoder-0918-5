@@ -1,49 +1,62 @@
-```kotlin
 # Compiled and build artifacts
+*.pyc
 *.class
-*.jar
-*.war
-*.ear
-*.aar
-*.so
-*.dll
+*.o
+*.obj
 *.exe
+*.dll
+*.so
+*.a
 *.out
-
-# Dependencies
-.gradle/
-build/
-dist/
-target/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-
-# Logs and temp files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 *.log
 *.tmp
 *.swp
 *.swo
 
-# Environment
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Environment files
 .env
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
-*.iml
-*.iws
-*.ipr
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Kotlin specific
-*.kotlin_metadata
-*.kotlin_built
-```
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
