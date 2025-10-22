@@ -1,0 +1,22 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name | default('nginx') }}"
+        state: restarted
+      notify: Wait for service to restart
+
+    - name: Ensure service is running
+      systemd:
+        name: "{{ service_name | default('nginx') }}"
+        state: started
+
+  handlers:
+    - name: Wait for service to restart
+      wait_for:
+        port: "{{ service_port | default(80) }}"
+        delay: 2
+        timeout: 30
