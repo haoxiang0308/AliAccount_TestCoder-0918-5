@@ -1,1 +1,3 @@
-(index.js is a source file, so no .gitignore rules needed)
+# Docker Compose files
+docker-compose-*.yml
+docker-compose-*.yaml
