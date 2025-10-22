@@ -1,51 +1,13 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# IDE files
-.vscode/
-.idea/
-
-# Python
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
+*.class
+*.o
+*.obj
+*.exe
+*.dll
 *.so
-
-# Build directories
-dist/
-build/
-target/
-.out
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-.env/
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+*.a
+*.out
 *.zip
 *.gz
 *.tar
@@ -68,4 +30,31 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+dist/
+build/
+target/
+*.log
+*.tmp
+*.swp
+*.swo
+*.log
+*.env.*
+.env
+.env.local
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+__pycache__/
+node_modules/
+venv/
+.venv/
+.julia/
+.julia-*/
+.julia/
+.julia-*/
+.zig/
+.zig-*/
+.idea/
+.vscode/
