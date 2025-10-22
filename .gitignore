@@ -1,21 +1,16 @@
-```
-# CI/CD
-.gitlab-ci.yml
-*.yml
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build artifacts
+build/
+dist/
+target/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
 
 # Dependencies
 node_modules/
@@ -24,14 +19,27 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-dist/
-build/
-target/
-.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*
 
 # Compressed files
 *.zip
@@ -56,4 +64,3 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
