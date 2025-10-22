@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file 'lhxt4xdt4m.py' is a source code file and should not be ignored.
+```
+#Shell scripts
+*.sh
+```
