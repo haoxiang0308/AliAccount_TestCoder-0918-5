@@ -1,10 +1,2 @@
 ```
-#Temp files
-*.m
-*.tmp
-*.swp
-*.swo
-
-#Logs
-*.log
 ```
