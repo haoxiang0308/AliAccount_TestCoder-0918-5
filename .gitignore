@@ -1,37 +1,24 @@
 ```
-# OCaml compiled files
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.exe
-*.out
-
-# OCaml build artifacts
-_dbuild/
-*.native
-*.byte
-
-# Dependencies
-.opam/
-esy.lock/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-
-# Logs
+#Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
 *.log
-
-# Environment
+*.tmp
+*.swp
+#Environment
 .env
 .env.local
-*.env.*
+.env.
+#Editors
+.vscode/
+.idea/
 ```
