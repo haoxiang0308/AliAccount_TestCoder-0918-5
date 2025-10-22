@@ -1,23 +1,12 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-*.adb~*
-*.ads~*
-
-# Logs and temp files
-*.log
+#Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Editors
-.vscode/
-.idea/
+#Build artifacts
+swap_and_save
 
-# System files
-.DS_Store
-Thumbs.db
+#Logs
+*.log
 ```
