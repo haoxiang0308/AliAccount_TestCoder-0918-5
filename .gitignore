@@ -1,26 +1,14 @@
-```
-# Compiled Haskell files
-*.hi
-*.o
-
-# Haskell build artifacts
+# Generated TypeScript files
+*.ts
+# Build artifacts
 dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-
-# IDE/Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
+build/
+# Dependencies
+node_modules/
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+*.swp
+# Editors
+.vscode/
+.idea/
