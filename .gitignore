@@ -1,40 +1,7 @@
 ```
-# Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
-*.o
-*.obj
-*.out
-
-# Dependencies
-.nimble/
-nimcache/
-
-# Logs and temp files
-*.log
+#Logs and temp files
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+#Temp files
+temp_filename.txt
 ```
