@@ -1,41 +1,24 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
+```gitignore
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
+#Environment
+.env
+.env.local
+.env.
+#Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-.env/
-target/
-build/
-dist/
 ```
