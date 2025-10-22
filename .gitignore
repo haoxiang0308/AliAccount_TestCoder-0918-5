@@ -1,5 +1,2 @@
-(book.xml is a source/config file, not a build artifact, dependency, or temp file - no ignores needed)
-
-```gitignore
-
+```
 ```
