@@ -1,8 +1,24 @@
-```
-# Executables
-find_max
-
-# Temporary files
+```plaintext
+#Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
+*.log
 *.tmp
-*.txt
+*.swp
+#Environment
+.env
+.env.local
+.env.*
+#Editors
+.vscode/
+.idea/
 ```
