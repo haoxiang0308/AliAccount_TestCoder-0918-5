@@ -1,1 +1,24 @@
-(as8notlg8m.py is a Python source file, which should not be ignored according to the rules)
+```gitignore
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+#Environment
+.env
+.env.local
+.env.
+#Editors
+.vscode/
+.idea/
+```
