@@ -1,96 +1,13 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-.pytest_cache/
-.mypy_cache/
-
-# Node
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-
-# Go
-*.a
-*.exe
-*.dll
-*.so
-*.dylib
-*.test
-*.prof
-.coverprofile
-go.sum
-go.mod
-vendor/
-
-# Java
 *.class
-*.jar
-*.war
-*.ear
-*.tar.gz
-target/
-.gradle/
-build/
-out/
-
-# C/C++
 *.o
 *.obj
 *.exe
 *.dll
 *.so
-*.dylib
 *.a
-*.lib
 *.out
-*.app
-*.bin
-*.elf
-
-# Compression
 *.zip
 *.gz
 *.tar
@@ -114,7 +31,32 @@ out/
 *.tar.xz
 *.tar.zst
 
-# System
-.DS_Store
-Thumbs.db
-```
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
