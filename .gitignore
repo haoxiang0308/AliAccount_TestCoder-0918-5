@@ -1,6 +1,5 @@
 #Compiled and build artifacts
 *.pyc
-*.class
 *.o
 *.obj
 *.exe
@@ -8,6 +7,9 @@
 *.so
 *.a
 *.out
+*.class
+*.jar
+*.war
 *.zip
 *.gz
 *.tar
@@ -38,10 +40,12 @@ venv/
 __pycache__/
 dist/
 build/
-.mypy_cache/
-.pytest_cache/
 target/
 .gradle/
+.julia/
+.julia/
+julia-*/
+zig*/
 
 #Editors and IDEs
 .vscode/
@@ -56,10 +60,12 @@ target/
 .env.local
 .env.*
 
-#Other common ignores
+#Coverage and testing
+.coverage
 coverage/
 htmlcov/
-.coverage
+.pytest_cache/
+.mypy_cache/
 
 #System files
 .DS_Store
