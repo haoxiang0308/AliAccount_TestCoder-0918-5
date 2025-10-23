@@ -51,3 +51,27 @@ defmodule TestModule do
   )
 end
 ```
+# PowerShell Script for Getting Process List
+
+This project also includes a PowerShell script that gets a list of processes and saves it to a file with a random name.
+
+## Files
+
+- `get_processes.ps1`: PowerShell script to get list of processes and save to a file with random name
+- `get_processes_bash.sh`: Bash script that demonstrates the same functionality on Linux systems
+
+## PowerShell Script Functionality
+
+The PowerShell script:
+- Generates a random filename using `[System.IO.Path]::GetRandomFileName()`
+- Gets the list of processes using `Get-Process`
+- Saves the process list to a text file with the random name
+- Outputs the name of the file where the process list was saved
+
+## Bash Script Functionality
+
+The Bash script:
+- Generates a random filename using `mktemp`
+- Gets the list of processes using `ps aux`
+- Saves the process list to a text file with the random name
+- Outputs the name of the file where the process list was saved
