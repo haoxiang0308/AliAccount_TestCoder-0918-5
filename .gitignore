@@ -56,7 +56,7 @@ target/
 .env.local
 .env.*
 
-#Coverage and test output
+#Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
