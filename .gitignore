@@ -1,25 +1,62 @@
-```
-# Compiled files
-*.mex*
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-*.a
-*.so
-*.dll
 *.exe
+*.dll
+*.so
+*.a
 *.out
-
-# MATLAB/Octave
-*.mat
-*.fig
 *.log
+*.tmp
+*.swp
+*.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Dependencies and build
-mexw*
-*.m~
-*~
-```
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-Wait, I need to reconsider this. The files `e6lhkgdB4X.m` and `linear_solver.m` appear to be MATLAB/Octave source files, not build artifacts. Since these are source code files (.m extensions), they should not be ignored. The list contains only source files and no build artifacts, dependencies, or temporary files.
+#Editors and IDEs
+.vscode/
+.idea/
 
-(empty — output nothing)
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
