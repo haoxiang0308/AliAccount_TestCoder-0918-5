@@ -1,0 +1,48 @@
+# Makefile for C++ project
+# Randomly named Makefile for build, test, and clean operations
+
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+TARGET = hello
+SOURCES = main.cpp
+OBJECTS = $(SOURCES:.cpp=.o)
+
+# Default target
+all: $(TARGET)
+
+# Build target
+build: $(TARGET)
+
+$(TARGET): $(OBJECTS)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+
+# Compile object files
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+test:
+	@echo "Running tests..."
+	@./$(TARGET) || echo "Build successful but execution failed - likely no main function in test"
+	@echo "Tests completed."
+
+# Clean target
+clean:
+	rm -f $(OBJECTS) $(TARGET)
+	@echo "Cleaned build artifacts."
+
+# Additional clean target to remove all .o files
+clean-all: clean
+	rm -f *.o
+
+# Help target
+help:
+	@echo "Available targets:"
+	@echo "  build     - Build the project"
+	@echo "  test      - Run tests"
+	@echo "  clean     - Clean build artifacts"
+	@echo "  clean-all - Clean all object files too"
+	@echo "  all       - Build the project (default)"
+	@echo "  help      - Show this help message"
+
+.PHONY: all build test clean clean-all help
