@@ -1,43 +1,97 @@
-#Compiled and build artifacts
+```
+# Configuration and deployment files
+*.yml
+*.yaml
+
+# Serverless framework
+.serverless/
+.sls/
+serverless-state.json
+serverless-*.json
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
 *.pyc
-*.class
-*.o
-*.obj
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.gitattributes
+.next
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+.nyc_output
+coverage/
+.nyc_output/
+coverage/
+
+# Compiled and binary files
 *.exe
 *.dll
 *.so
 *.a
+*.o
+*.obj
 *.out
-*.beam
-*.erl
-#Dependencies
-.venv/
-venv/
-node_modules/
+*.class
+
+# Archives
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.gz
+*.rar
+*.7z
+
+# Build directories
 target/
-.gradle/
-.julia/
-.julia-*/
-.zig/
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*.cache
-#Environment
-.env
-.env.local
-.env.*
-#Editors
-.vscode/
-.idea/
-#System files
+build/
+dist/
+out/
 .DS_Store
-Thumbs.db
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
+```
