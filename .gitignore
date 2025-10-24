@@ -1,4 +1,9 @@
 ```
-# Configuration files
-*.hcl
+# Environment files
+*.env
+*.env.local
+*.env.*
+
+# Configuration files with patterns
+*config_*.ini
 ```
