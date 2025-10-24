@@ -1,15 +1,18 @@
 ```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
@@ -19,39 +22,13 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-*.so
-
-# Testing
-.coverage
+# Coverage
+coverage/
 htmlcov/
-.coverage.*
-.nosetests.xml
-coverage.xml
-*.cover
-*.py,cover
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pytest
-.pytest_cache/
+.coverage
 
 # OS generated files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 ```
