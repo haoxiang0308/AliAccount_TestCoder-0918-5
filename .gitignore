@@ -1,40 +1,65 @@
-```
-# Build artifacts
-zig-cache/
-zig-out/
+# Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-.zig-cache/
-zig-cache/
-zig-out/
+lib/
+libs/
+jars/
+target/
+build/
+dist/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+*.iml
+*.iws
+*.swo
+*.swn
+
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Compression artifacts
+# Package managers
+node_modules/
+__pycache__/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.env/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+.pip/
+.npm/
+.yarn/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.DS_Store
+._*
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -57,4 +82,10 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+# Build directories
+out/
+bin/
+obj/
+tmp/
+temp/
