@@ -1,24 +1,54 @@
-```gitignore
-#Compiled and build artifacts
+```
+# Compiled and build artifacts
 *.pyc
 __pycache__/
-*.o
-*.obj
-dist/
-build/
-#Dependencies
-.venv/
-venv/
-node_modules/
-#Logs and temp files
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-#Environment
+
+# Environment
 .env
 .env.local
-.env.
-#Editors
+*.env.*
+
+# Editors
 .vscode/
 .idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.whl
+*.tar.gz
+*.zip
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
