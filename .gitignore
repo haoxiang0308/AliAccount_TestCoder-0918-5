@@ -1,33 +1,3 @@
-```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.po
-*.so
-*.o
-*.obj
+(useCounter_hook_8372.jsx is a source file, so no .gitignore rules needed)
 
-# Dependencies
-cpan/
-local/
-lib/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(empty — output nothing)
