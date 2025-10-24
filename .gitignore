@@ -1,74 +1,34 @@
 ```
-# Configuration files
-*.env
-*.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Compiled files
-*.pyc
-*.class
+# Compiled and build artifacts
+*.mex*
 *.o
-*.exe
-*.dll
-*.so
-*.a
 *.obj
 *.out
 
-# Editor files
+# Dependencies
+.mltbx/
+# MATLAB cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# MATLAB specific
+*.fig
+*.mat
+*.mex*
+*.mexa64
+*.mexw64
+*.mexw32
+*.mexmaci64
+*.mexmaca64
 ```
