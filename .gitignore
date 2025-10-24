@@ -1,7 +1,1 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-```
+Nothing should be ignored based on the provided file changes. The added file 'ghka2JLPKa.go' is a source code file (.go extension) which should not be ignored according to rule #7, and there are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore patterns.
