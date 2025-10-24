@@ -1,2 +1,11 @@
+```gitignore
+# PowerShell script backups and temp files
+*.ps1~
+*~
 ```
-```
+
+Wait, let me reconsider - the PowerShell files shown are likely the actual source files being added, not temporary files. Since these appear to be legitimate PowerShell script files (.ps1) and not build artifacts, temp files, or dependencies, they should not be ignored.
+
+Actually, looking at the file extensions - these are .ps1 files which are PowerShell script files, which are source code files. According to rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, the output should be empty.
+
+(empty - output nothing)
