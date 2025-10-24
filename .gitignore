@@ -1,9 +1,11 @@
-```
-# R-specific ignores
-*.rds
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
-.Renviron
+```gitignore
+# PowerShell session files
+*.ps1
+
+# Temporary and session files
+*.tmp
+*.swp
+
+# Logs
+*.log
 ```
