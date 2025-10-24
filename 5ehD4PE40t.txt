@@ -1,0 +1,5 @@
+Numbers: [1, 5, 3, 9, 2, 8, 4, 7, 6, 10, -3, 15, 12]
+Sum: 79.00
+Average: 6.08
+Maximum: 15
+Minimum: -3
