@@ -1,1 +1,19 @@
-Nothing should be ignored based on the provided file changes. The added file '1QwPESyTrH.f90' is a source code file (.f90 extension indicates Fortran 90 source code), which should not be ignored according to the rules.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+vendor/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+*.env.*
+# Editors
+.vscode/
+.idea/
+```
