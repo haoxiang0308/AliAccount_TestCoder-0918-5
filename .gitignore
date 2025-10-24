@@ -1,4 +1,44 @@
 ```
-# GraphQL operation files
-*_*.graphql
+# Erlang/OTP build artifacts
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
+*.dump
+
+# Common build directories
+ebin/
+deps/
+_build/
+rel/
+
+# Temporary files
+*~
+*.tmp
+*.swp
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage and test artifacts
+.coverage
+coverage/
+htmlcov/
 ```
