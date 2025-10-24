@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.php~
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a single PHP source file being added without any build artifacts, dependencies, or temporary files.
