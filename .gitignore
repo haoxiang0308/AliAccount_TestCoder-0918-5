@@ -1,21 +1,88 @@
-# Compiled and build artifacts
-*.pyc
+```
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Python
 __pycache__/
-*.o
-*.obj
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+.env.local
+pyvenv.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Build artifacts
+dist/
+build/
+*.egg
+*.egg-info/
+.tox/
+.coverage
+coverage/
+htmlcov/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+*.nib
+*~
+.\#*
+.#
+*#
+*.swp
+*.swo
+*~
+.\#*
+.#
+*#
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.patch
+*.diff
+*.dump
+*.core
+*.stackdump
+*.pid
+*.seed
+*.pid.lock
+*.sock
+*.out
 *.exe
 *.dll
 *.so
-*.a
-*.out
+*.dylib
 *.class
 *.jar
-dist/
-build/
-target/
+*.war
+*.ear
 *.zip
-*.gz
 *.tar
+*.gz
 *.tgz
 *.bz2
 *.xz
@@ -35,40 +102,4 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.julia/
-.julia-*/
-.julia-*/.*
-.julia-*/.*
-julia-*/
-zig*/
-.target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+```
