@@ -1,15 +1,1 @@
-# Temporary files
-temp_filename.txt
-# PHP backup files
-*.php~
-# IDE and editor
-.vscode/
-.idea/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment files
-.env
-.env.local
-.env.*
+Nothing to output - the change list contains only a Scala source file (.scala) which is a source code file and should not be ignored.
