@@ -1,10 +1,11 @@
 ```
-# Terraform files
-*.tf
-*.tfstate
-*.tfvars
-.terraform/
-
-# Temporary/volatile files
-*$(date*
+# R-specific build artifacts and temp files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.rds
+*.RData
+*.Rapp.history
+*.Rproj.lock
 ```
