@@ -1,23 +1,22 @@
 ```
-# Thrift generated files
-*.thrift.g
-*.thrift.c
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.java
-*.thrift.rb
-*.thrift.php
-*.thrift.go
-*.thrift.swift
-*.thrift.perl
-*.thrift.csharp
-*.thrift.d
-*.thrift.cpp
-*.thrift.st
-*.thrift.erl
-*.thrift.hs
-*.thrift.html
-*.thrift.md
-gen-*/
+# Compiled and build artifacts
+*.rs.bk
+*.rs~
+
+# Dependencies
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
