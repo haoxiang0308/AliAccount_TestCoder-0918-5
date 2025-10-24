@@ -1,33 +1,6 @@
-# Compiled and build artifacts
-*.class
-*.jar
-*.o
-*.obj
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Editors and IDEs
-.vscode/
-.idea/
-
-# Coverage and test reports
-.coverage
-coverage/
-htmlcov/
+```
+# Thrift generated files
+*.thrift.gen*
+*.thrift~
+*.thrift.bak
+```
