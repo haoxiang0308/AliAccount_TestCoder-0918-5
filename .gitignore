@@ -1,14 +1,11 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.hi
+# Compiled and build artifacts
+*.plc
+*.plx
 
 # Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
-.stack-work/
+cpanfile/
+local/
 
 # Logs and temp files
 *.log
@@ -26,8 +23,18 @@ dist-newstyle/
 *.swp
 *.swo
 
-# Build artifacts
-cabal.project.local
-cabal.project.freeze
-stack.yaml.lock
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Perl-specific
+/blib/
+/_build/
+*.tar.gz
+*.zip
 ```
