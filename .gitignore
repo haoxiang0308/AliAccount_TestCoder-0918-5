@@ -1,29 +1,33 @@
 ```
-# Dart/Flutter build artifacts
-.dart_tool/
-.build/
-dist/
-packages/
+# Compiled and build artifacts
+*.swiftc
+*.o
+*.obj
+*.out
 
 # Dependencies
-pubspec.lock
+Pods/
+Carthage/
+.build/
+DerivedData/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# OS generated files
+# macOS
 .DS_Store
-Thumbs.db
+*.DS_Store
 ```
