@@ -1,1 +1,17 @@
-Nothing needs to be added to .gitignore as the changes only include source/config files (.md, .txt) without any build artifacts, dependencies, or temporary files that should be ignored.
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
+_build/
+# Dependencies
+deps/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+```
