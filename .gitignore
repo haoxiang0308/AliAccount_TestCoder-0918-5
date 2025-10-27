@@ -1,4 +1,8 @@
 ```
-*.tmp
-temp_filename.txt
+# R-specific ignores
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
