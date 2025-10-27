@@ -1,12 +1,17 @@
 ```
 # Compiled and build artifacts
+*.beam
 *.o
 *.obj
-*.out
+
+# Erlang/Elixir specific
+.eunit/
+_rebuild/
+erl_crash.dump
 
 # Dependencies
-.julia/
-.zig-cache/
+rebar3/
+_build/
 
 # Logs and temp files
 *.log
@@ -17,8 +22,7 @@
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
