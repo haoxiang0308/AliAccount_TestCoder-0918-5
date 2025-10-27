@@ -1,3 +1,8 @@
 ```
-*.m
+# Temp files
+*.tmp
+temp_*
+
+# Logs
+*.log
 ```
