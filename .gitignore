@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore as the changes only include source/config files (.md, .txt) without any build artifacts, dependencies, or temporary files that should be ignored.
+Nothing should be ignored since the added files are Python source files (.py) which are source code and should be tracked in version control.
