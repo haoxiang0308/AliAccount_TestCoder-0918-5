@@ -1,1 +1,30 @@
-Nothing to ignore - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files.
+```
+# TypeScript/JavaScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
+
+# Dependencies
+node_modules/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Coverage and test results
+coverage/
+htmlcov/
+.nyc_output/
+.jest/
+```
