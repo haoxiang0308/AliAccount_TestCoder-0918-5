@@ -1,7 +1,3 @@
 ```
-# R-specific files
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
+*.m
 ```
