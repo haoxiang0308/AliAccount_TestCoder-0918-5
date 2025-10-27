@@ -1,53 +1,57 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Julia installation
+julia-*/
+!julia-*/share/julia/stdlib/v1.9/**/.gitignore
+
+# Compressed files
+*.tar.gz
+*.gz
+
+# Build artifacts and compiled files
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
 *.o
 *.obj
+*.out
+*.ji
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Documentation and HTML files
+*.html
 
-# Logs and temp files
+# Configuration and cache files
+*.cache
+
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
+# Coverage and testing
 coverage/
 htmlcov/
 .coverage
 
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-*.whl
-*.spec
+# Dependency directories (if any Julia-specific package managers create them)
+.julia/
 
-# R specific
-.Rproj.user/
-.Rhistory
-.Rdata
-.Renviron
-*.RData
-*.rds
-*.Rds
 ```
+julia-1.9.4-linux-x86_64.tar.gz.1
