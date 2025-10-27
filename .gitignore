@@ -1,5 +1,4 @@
 ```
-# CI/CD
-.gitlab-ci.yml
-test_job_*.yml
+# Workflow files
+test-workflow-*.yml
 ```
