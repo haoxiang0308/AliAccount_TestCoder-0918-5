@@ -1,4 +1,27 @@
 ```
-# Compiled and build artifacts
-*.fs
+# VBA specific
+*.vba
+*.bas
+*.frm
+*.cls
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
