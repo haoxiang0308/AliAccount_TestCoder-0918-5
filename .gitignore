@@ -1,35 +1,29 @@
 ```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.d.ts
+# Dart/Flutter build artifacts
+.dart_tool/
+.build/
+dist/
+packages/
 
 # Dependencies
-node_modules/
+pubspec.lock
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage and test artifacts
-coverage/
-htmlcov/
-*.coverage
-.pytest_cache/
-.mypy_cache/
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
 
-# Distribution and build directories
-dist/
-build/
-target/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
