@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+Nothing to ignore - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files.
