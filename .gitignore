@@ -1,5 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-test_job_*.yml
-```
+Nothing should be ignored based on the provided file changes. The added file 'LBCpyReAej.rb' is a source code file and should not be added to .gitignore.
