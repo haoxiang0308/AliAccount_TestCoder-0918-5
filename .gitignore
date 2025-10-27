@@ -1,4 +1,31 @@
 ```
-# GraphQL files
-*.graphql
+# Compiled and build artifacts
+*.class
+*.dex
+*.so
+*.aar
+*.jar
+*.apk
+*.aab
+# Dependencies
+.libs/
+# Editors
+.idea/
+*.iml
+*.iws
+*.swp
+*.swo
+# Build directories
+build/
+app/build/
+.gradle/
+# Environment
+.env
+.env.local
+.env.*
+# Logs
+*.log
+# Temp files
+*.tmp
+*.temp
 ```
