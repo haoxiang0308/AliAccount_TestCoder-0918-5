@@ -1,51 +1,57 @@
 ```
-# Configuration files
-*.yml
-*.yaml
-
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.class
+*.pyc
+*.o
+*.obj
+*.out
+obj/
+bin/
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
+*.swo
 # Environment
 .env
 .env.local
-.env.*
-
+*.env.*
 # Editors
 .vscode/
 .idea/
-
-# Coverage
+# Build outputs
+dist/
+build/
+release/
+debug/
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.so
+*.dylib
+# OS generated files
+.DS_Store
+Thumbs.db
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nosetests*
-
-# Build and dist
-build/
-dist/
-*.egg
-*.egg-info/
-.installed.cfg
-*.egg-info/
-
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
