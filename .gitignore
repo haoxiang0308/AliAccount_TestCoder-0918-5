@@ -1,3 +1,1 @@
-```
-*.m
-```
+Nothing to ignore - the added files are source code files (.jl extension) and there are no build artifacts, dependencies, or temporary files in the changes.
