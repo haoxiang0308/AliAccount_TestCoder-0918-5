@@ -1,4 +1,8 @@
 ```
-# SQL query files are source code - don't ignore them
-# users_query.sql should be tracked in version control
+# Logs and temp files
+*.log
+*.tmp
+
+# JSON response files (likely generated)
+*.json
 ```
