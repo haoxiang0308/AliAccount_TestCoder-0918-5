@@ -1,33 +1,20 @@
 ```
-# Compiled and build artifacts
-*.swiftc
-*.o
-*.obj
-*.out
-
-# Dependencies
-Pods/
-Carthage/
-.build/
-DerivedData/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Prolog/Logic programming
+*.pl
+*.prolog
+*.qlf
+*.lq
+*.P
+*.L
+*.pro
+*.ecl
+*.plg
+*.prologdb
+*.prolog_history
+*.prolog-ls
 *.swp
 *.swo
-
-# macOS
+*~
 .DS_Store
-*.DS_Store
+Thumbs.db
 ```
