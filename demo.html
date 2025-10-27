@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旋转动画演示</title>
+    <link rel="stylesheet" href="rotate-animation.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+        
+        .container {
+            text-align: center;
+        }
+        
+        .controls {
+            margin-top: 30px;
+        }
+        
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        button:hover {
+            background-color: #2980b9;
+        }
+        
+        .other-examples {
+            margin-top: 50px;
+        }
+        
+        .example {
+            display: inline-block;
+            margin: 20px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .text-rotate {
+            font-size: 24px;
+            animation: rotate 3s linear infinite;
+        }
+        
+        .image-rotate {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            animation: rotate 4s linear infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>旋转动画演示</h1>
+        
+        <div class="rotate-element"></div>
+        
+        <div class="controls">
+            <button onclick="toggleAnimation()">暂停/继续动画</button>
+            <button onclick="changeSpeed()">改变速度</button>
+        </div>
+        
+        <div class="other-examples">
+            <h2>其他旋转动画示例</h2>
+            <div class="example">
+                <div class="text-rotate">↻ 文字旋转</div>
+            </div>
+            <div class="example">
+                <div class="image-rotate"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let isAnimating = true;
+        let speed = 2;
+        
+        function toggleAnimation() {
+            const elements = document.querySelectorAll('.rotate-element, .text-rotate, .image-rotate');
+            elements.forEach(el => {
+                if (isAnimating) {
+                    el.style.animationPlayState = 'paused';
+                } else {
+                    el.style.animationPlayState = 'running';
+                }
+            });
+            isAnimating = !isAnimating;
+        }
+        
+        function changeSpeed() {
+            speed = speed === 2 ? 0.5 : speed === 0.5 ? 4 : 2;
+            const elements = document.querySelectorAll('.rotate-element, .text-rotate, .image-rotate');
+            elements.forEach(el => {
+                el.style.animationDuration = speed + 's';
+            });
+        }
+    </script>
+</body>
+</html>
