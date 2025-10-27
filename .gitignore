@@ -1,33 +1,10 @@
 ```
-# Dependencies
-node_modules/
+# Backup files
+*backup*
 
-# Logs
-*.log
+# Script files
+*.sh
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Package manager
-package-lock.json
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Temp files
-*.tmp
-*.swp
-
-# Tests
-*.tmp
-
-# Build artifacts
-*.js.map
+# Test files
+test_file.txt
 ```
