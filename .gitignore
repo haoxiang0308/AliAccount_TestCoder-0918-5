@@ -1,34 +1,33 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
 # Dependencies
-.venv/
-venv/
-.mypy_cache/
-.pytest_cache/
+node_modules/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Package manager
+package-lock.json
+
+# IDE
 .vscode/
 .idea/
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# System files
+# OS
 .DS_Store
 Thumbs.db
+
+# Temp files
+*.tmp
+*.swp
+
+# Tests
+*.tmp
+
+# Build artifacts
+*.js.map
 ```
