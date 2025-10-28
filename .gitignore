@@ -1,6 +1,1 @@
-```
-*.tex
-*.aux
-*.log
-*.tmp
-```
+Nothing should be ignored based on the provided file changes. The added files (`focus-input-directive.vue`, `v-focus-directive.vue`) are source code files that should be tracked in version control.
