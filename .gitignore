@@ -1,10 +1,7 @@
-```yaml
-# YAML files (if they are build artifacts or temporary)
-*.yml
-*.yaml
+```
+# SQL query files (if they are generated)
+*.sql
 
-# If these are temporary/backup files
-*~
-*.tmp
-*.bak
+# If this is a database project, you might want to preserve SQL files
+# In which case, no ignore rule is needed for .sql files
 ```
