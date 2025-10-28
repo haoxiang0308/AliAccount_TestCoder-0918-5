@@ -1,4 +1,37 @@
 ```
-# XML files
-*.xml
+# Julia build artifacts and dependencies
+*.ji
+*.jl.cov
+*.jl.mem
+*.so
+*.dylib
+*.dll
+*.o
+*.obj
+
+# Julia specific directories
+.julia/
+__pycache__/
+*.tmp
+*.log
+
+# Backup files
+*~
+*.bak
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
 ```
