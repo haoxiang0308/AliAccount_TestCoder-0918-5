@@ -1,8 +1,27 @@
 ```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Erlang/OTP specific
+.eunit/
+.coverage/
+.erlang.cookie
+
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# JSON response files (likely generated)
-*.json
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
