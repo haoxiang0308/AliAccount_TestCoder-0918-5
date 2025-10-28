@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing should be ignored based on the provided file changes, as they are all Python source files (.py) which are legitimate source code files that should be tracked in version control.
