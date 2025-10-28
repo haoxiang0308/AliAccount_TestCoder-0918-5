@@ -1,0 +1,11 @@
+2023-06-15 10:30:01 INFO Application started
+2023-06-15 10:30:02 DEBUG Initializing modules
+2023-06-15 10:30:03 ERROR Database connection failed
+2023-06-15 10:30:04 INFO Retrying connection
+2023-06-15 10:30:05 ERROR Failed to connect to database
+2023-06-15 10:30:06 DEBUG Checking credentials
+2023-06-15 10:30:07 INFO Connection established
+2023-06-15 10:30:08 FATAL Server crashed due to exception
+2023-06-15 10:30:09 ERROR Error handling routine failed
+2023-06-15 10:30:10 DEBUG Cleaning up resources
+2023-06-15 10:30:11 INFO Shutdown complete
