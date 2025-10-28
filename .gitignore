@@ -1,8 +1,1 @@
-```
-# R-specific ignores
-*.rds
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-```
+Nothing to output - the change list contains only a single MATLAB source file (.m) which should not be ignored.
