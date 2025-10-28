@@ -1,4 +1,4 @@
 ```
-# CI/CD
-.github/workflows/
+# Temporary docker-compose files
+docker-compose-*.yml
 ```
