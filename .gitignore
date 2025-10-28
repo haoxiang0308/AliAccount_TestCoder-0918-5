@@ -1,34 +1,20 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
 # Dependencies
-.venv/
-venv/
-.mypy_cache/
-.pytest_cache/
-
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
 # Environment
 .env
 .env.local
-*.env.*
-
+.env.*
 # Editors
 .vscode/
 .idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
