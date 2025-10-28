@@ -1,4 +1,7 @@
 ```
-# Compiled and build artifacts
-*.proto
+# VBA files are source code - not ignoring them
+# .vba files are typically source code and should be version controlled
+
+# Only random_name.txt might be a temporary file, but it's a text file
+# Without clear indication it's a generated/temporary file, not ignoring
 ```
