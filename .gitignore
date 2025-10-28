@@ -1,35 +1,8 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.dll
-*.so
-*.exe
-*.class
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
+# System files
 *.tmp
 *.swp
-*.swo
 
-# Editors
-.vscode/
-.idea/
-
-# Build directories
-dist/
-build/
-target/
+# PowerShell session files
+*.ps1
 ```
