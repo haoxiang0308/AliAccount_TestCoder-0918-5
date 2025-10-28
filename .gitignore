@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a single Python source file being added without any build artifacts, dependencies, or temporary files.
+Nothing needs to be added to .gitignore for this change list. The file `find_emails.pl` is a Perl source file that should be tracked in version control.
