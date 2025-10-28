@@ -1,35 +1,4 @@
 ```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.d.ts
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
 *.tmp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and test artifacts
-coverage/
-htmlcov/
-*.coverage
-.pytest_cache/
-.mypy_cache/
-
-# Distribution and build directories
-dist/
-build/
-target/
+tmp.*.sh
 ```
