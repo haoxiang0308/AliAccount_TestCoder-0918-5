@@ -1,4 +1,4 @@
 ```
-# Configuration files
-*.xml
+# Docker
+docker-compose-*.yml
 ```
