@@ -1,11 +1,3 @@
-```
-# JSON data files (if they are generated/temporary)
-*.json
+(pg_conn_vd8dvkm5.py and postgres_connect_abc123.py are source files, and no build artifacts, dependencies, or temp files are present in the changes)
 
-# If these are build artifacts or temporary files, ignore them
-Bq18sJoWjfe6.json
-LgALkhBvpdZg.json
-VKN1BkUuQx.json
-book_data.json
-book_info.json
-```
+(empty — output nothing)
