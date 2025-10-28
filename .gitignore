@@ -1,15 +1,13 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+# Compiled files
+*.cr
+
+# Temp files
+*.tmp
+*.temp
+
+# Random files
+rand_name.txt
+time_output.cr
+oausooxszv.cr
 ```
