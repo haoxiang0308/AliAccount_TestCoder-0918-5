@@ -1,7 +1,7 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Configuration files
+*.yml
+*.yaml
 
 # Logs and temp files
 *.log
@@ -11,79 +11,43 @@ __pycache__/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.so
-.Python
-*.pyc
+# Dependencies
+node_modules/
+.venv/
+venv/
 __pycache__/
-*$py.class
-*$py.o
-*$py.d
-build/
-develop-eggs/
+.mypy_cache/
+.pytest_cache/
 dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
+build/
+target/
+.gradle/
 
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# System
+# System files
 .DS_Store
 Thumbs.db
 
-# Testing
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Virtual environments
-venv/
-.venv/
-ENV/
-env.bak/
-venv.bak/
-
-# Logs
-*.log
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
 *.out
-*.pid
 
-# Environment specific
-.env
-.env.local
-*.env.*
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
