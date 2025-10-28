@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes, as they are only Lua source files (.lua) which are legitimate source code files that should be tracked in version control.
+Nothing to ignore - the change list contains only a single Lua source file (.lua) which is a source code file and should not be ignored.
