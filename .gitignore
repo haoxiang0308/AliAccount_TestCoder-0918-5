@@ -1,31 +1,30 @@
 ```
-# Compiled and build artifacts
-*.class
-*.dex
+# R-specific files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rprofile
+.Renviron
+.Rbuildignore
+# Compiled files
+*.o
 *.so
-*.aar
-*.jar
-*.apk
-*.aab
+*.dll
+*.dylib
 # Dependencies
-.libs/
-# Editors
-.idea/
-*.iml
-*.iws
+renv/
+packrat/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
-*.swo
-# Build directories
-build/
-app/build/
-.gradle/
 # Environment
 .env
 .env.local
 .env.*
-# Logs
-*.log
-# Temp files
-*.tmp
-*.temp
+# Editors
+.vscode/
+.idea/
 ```
