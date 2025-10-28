@@ -1,5 +1,10 @@
-```
-# CI/CD
-.gitlab-ci.yml
-test_job_*.yml
+```yaml
+# YAML files (if they are build artifacts or temporary)
+*.yml
+*.yaml
+
+# If these are temporary/backup files
+*~
+*.tmp
+*.bak
 ```
