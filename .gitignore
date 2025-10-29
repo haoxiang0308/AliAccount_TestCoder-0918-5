@@ -1,4 +1,8 @@
 ```
-# XML files
-*.xml
+# Configuration files
+*.yml
+*.yaml
+
+# Serverless framework
+.serverless/
 ```
