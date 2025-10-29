@@ -1,57 +1,33 @@
 ```
-# Julia installation
-julia-*/
-!julia-*/share/julia/stdlib/v1.9/**/.gitignore
+# System files
+Thumbs.db
+.DS_Store
 
-# Compressed files
-*.tar.gz
-*.gz
+# PowerShell session files
+*.ps1
 
-# Build artifacts and compiled files
-*.so
-*.dll
-*.dylib
-*.a
-*.lib
-*.o
-*.obj
-*.out
-*.ji
-
-# Documentation and HTML files
-*.html
-
-# Configuration and cache files
-*.cache
-
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Editor/IDE files
-.vscode/
-.idea/
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
 
-# Dependency directories (if any Julia-specific package managers create them)
-.julia/
-
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env/
 ```
-julia-1.9.4-linux-x86_64.tar.gz.1
