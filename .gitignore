@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes. The added file `form_handler_5f3b8a2d.php` is a source code file that should be tracked in version control.
+```bash
+# Shell script backups
+*.sh~
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
+```
