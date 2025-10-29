@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The added file '6vlxdt0uic.py' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+.dune/
+.opam/
+esy.lock/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.out
+```
