@@ -1,25 +1,8 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.o.adb
-*.ali.adb
+```yaml
+# Kubernetes manifests
+*.yaml
+*.yml
 
-# Dependencies
-*.deps
-*.gpr
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# If this is specifically for nginx deployment, keep the added file
+# but ignore other generated/compiled files as needed
 ```
