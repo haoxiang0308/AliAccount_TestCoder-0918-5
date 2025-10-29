@@ -1,41 +1,43 @@
-```haskell
-# Compiled and build artifacts
+```
+# Build artifacts
 *.o
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.dyn_hi
-*.p_o
-*.p_hi
-*.so
-*.dll
-*.exe
+*.obj
+*.out
+build/
 dist/
-dist-newstyle/
-cabal-dist/
+target/
 
 # Dependencies
-.stack-work/
-.cabal-sandbox/
-cabal-dev/
-*.cabal.sdist
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+.pip/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 *.swp
-*~
+*.swo
 
-# Environment
-.env
-.env.local
-.env.*
+# System
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
