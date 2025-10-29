@@ -1,8 +1,1 @@
-```
-# Configuration and API response files
-*.json
-!*.json  # Keep JSON files unless they're specifically build artifacts
-
-# If these are temporary API response files, you might want to ignore them
-# api_response.json
-```
+(empty)
