@@ -1,1 +1,14 @@
-Nothing to output - the added file 'Ify7nFAgh7.py' is a source code file and should not be ignored.
+```
+*.pyc
+__pycache__/
+*.log
+*.tmp
+*.swp
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+```
