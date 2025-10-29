@@ -1,1 +1,4 @@
-Nothing to ignore - the added file is a TypeScript source file (.ts) which should be tracked in version control.
+```
+# Compiled and build artifacts
+*.v
+```
