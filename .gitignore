@@ -1,24 +1,18 @@
 ```
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.jenkins/
+# Generated from file changes
+# Protobuf generated files
+*.pb.go
+*.pb.py
+*.pb.js
+*.pb.ts
+*.pb.dart
+*.pb.rs
+*.pb.php
+*.pb.java
+*.pb.kt
+*.pb.swift
+*.pb.objc
+*.pb.c
+*.pb.h
+gen/
 ```
