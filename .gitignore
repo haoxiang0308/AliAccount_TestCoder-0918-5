@@ -1,26 +1,49 @@
 ```
 # Compiled and build artifacts
-*.ji
+*.pyc
+__pycache__/
 *.o
 *.obj
 *.out
 
 # Dependencies
-.julia/
-deps/
-test/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
-.julia_scratch/
-```
+.vscode/
+.idea/
 
-Wait, let me reconsider. The only file added is `quadratic_solver.jl` which is a Julia source file. There are no build artifacts, dependency directories, or temporary files in the changes. The file changes contain only source code.
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-```
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
 
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
 ```
