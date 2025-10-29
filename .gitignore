@@ -1,29 +1,6 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-
-# Dependencies
-target/
-.gradle/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
+*.temp
+*.xml
 ```
