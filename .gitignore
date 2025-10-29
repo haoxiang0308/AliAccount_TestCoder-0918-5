@@ -1,54 +1,57 @@
 ```
-# Script files
-*.sh
+# VBA/Office files
+*.bas
+*.vba
+*.vbs
+*.dba
+*.frx
+*.ctl
+*.cls
+*.frm
+*.scc
 
-# Logs and temp files
-*.log
+# Office backup and temp files
 *.tmp
-*.swp
+*.~*
+*.bak
+*.cache
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compiled files
-*.pyc
-*.class
+# Build artifacts
+*.obj
 *.o
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+build/
+dist/
+target/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.jar
+*.war
+*.ear
 *.zip
 *.gz
 *.tar
