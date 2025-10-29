@@ -1,8 +1,8 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-.terraform.lock.hcl
+# SQL query files (if they are temporary/generated)
+*.sql
+
+# If these are generated/temporary files, otherwise remove this rule
+query_*.sql
+users_query_*.sql
 ```
