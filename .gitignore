@@ -1,5 +1,10 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Backup files
+backup_*
+
+# Script files (if they are temporary)
+*.sh
+
+# Test files
+test_file.txt
 ```
