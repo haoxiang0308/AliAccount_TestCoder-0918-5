@@ -1,19 +1,18 @@
 ```
 # Compiled and build artifacts
-*.adb
 *.o
 *.obj
-*.class
-*.pyc
-__pycache__/
+*.out
+build/
+dist/
 
 # Dependencies
-node_modules/
 venv/
 .venv/
-.env
-.env.local
-*.env.*
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
@@ -24,36 +23,17 @@ venv/
 .vscode/
 .idea/
 
-# System files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Other common ignores
 .DS_Store
 Thumbs.db
-
-# Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+.mypy_cache/
+.pytest_cache/
 ```
