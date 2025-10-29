@@ -1,6 +1,4 @@
 ```
-*.tex
-*.aux
-*.log
-*.tmp
+# Compiled and build artifacts
+*.ex
 ```
