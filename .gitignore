@@ -1,10 +1,1 @@
-```yaml
-# YAML files (if they are build artifacts or temporary)
-*.yml
-*.yaml
-
-# If these are temporary/backup files
-*~
-*.tmp
-*.bak
-```
+Nothing to output - the change list contains only a Scala source file (.scala) which should not be ignored.
