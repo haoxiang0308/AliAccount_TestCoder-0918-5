@@ -1,6 +1,6 @@
 ```
-# VBA files
-*.vba
+# Web artifacts
+*.html
 
 # Temporary files
 *.tmp
@@ -14,28 +14,34 @@
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Build artifacts
+dist/
+build/
+target/
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python
+# Dependencies
+node_modules/
+venv/
+.venv/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
-*.so
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
