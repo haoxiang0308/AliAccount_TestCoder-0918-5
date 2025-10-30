@@ -1,31 +1,11 @@
 ```
-# Compressed files
-*.tar.gz
-
-# Scala build artifacts
-*.class
-*.jar
-*.scala_bak
-target/
-lib_managed/
-project/project/
-*.log
-
-# Dependencies
-lib/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
 ```
