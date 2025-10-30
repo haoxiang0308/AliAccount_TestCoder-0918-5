@@ -1,21 +1,6 @@
 ```
 # Compiled and build artifacts
-*.plc
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.pyc
+__pycache__/
+*.pp
 ```
