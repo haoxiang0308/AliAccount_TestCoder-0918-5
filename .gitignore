@@ -1,5 +1,10 @@
 ```
-# Compiled files
-*.adb
-*.ali
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files that might contain sensitive data
+*config*.toml
+*settings*.toml
 ```
