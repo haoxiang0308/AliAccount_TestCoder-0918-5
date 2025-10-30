@@ -1,4 +1,1 @@
-```toml
-# Configuration file
-61Lheir5BhqT.toml
-```
+Nothing to ignore - the added files are Ruby source code files (.rb) which should be tracked in version control.
