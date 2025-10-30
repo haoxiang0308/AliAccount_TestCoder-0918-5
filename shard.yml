@@ -1,0 +1,11 @@
+name: crystal_example
+version: 0.1.0
+
+dependencies:
+  http_client:
+    github: your-tools/http_client
+    version: ~> 0.6.0
+
+targets:
+  crystal_example:
+    main: src/main.cr
