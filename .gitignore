@@ -1,15 +1,26 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Docker and compose
-.dockerenv
-!docker-compose.yml
-!fed9b0093626117e.yml
-
-# Configuration files (preserve the added config)
-!*.yml
-!*.yaml
+# Editors
+.vscode/
+.idea/
 ```
