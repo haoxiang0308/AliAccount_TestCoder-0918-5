@@ -1,32 +1,3 @@
 ```
-# Database files
-*.db
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Environment
-.venv/
-venv/
-env/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*~
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Backup files
-*~
-*.bak
-*.backup
+*.html
 ```
