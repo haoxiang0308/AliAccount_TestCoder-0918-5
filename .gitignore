@@ -1,26 +1,12 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.out
+```toml
+# Configuration backup files
+*.toml~
 
-# Dependencies
-build/
-dist/
-
-# Logs and temp files
-*.log
+# Temporary and backup files
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+*~
 ```
+
+Wait, let me reconsider. The added file `servers_6cbc8c25.toml` appears to be a configuration file (`.toml`), not a build artifact or temporary file. It looks like a legitimate source/config file that should be version controlled. No files in the changeset require ignoring.
+
+(empty — output nothing)
