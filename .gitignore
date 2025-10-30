@@ -1,1 +1,37 @@
-(empty)
+```
+# Terraform files
+*.tf
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+*.tf.json
+*.tfplan
+*.tfstate.backup
+*.tfstate.lock.info
+*.log
+*.out
+*.backup
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
