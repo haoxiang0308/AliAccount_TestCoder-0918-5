@@ -1,1 +1,27 @@
-Nothing to ignore - the added files are source code files (.jl extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
+
+# Dependencies
+.zigmod/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
