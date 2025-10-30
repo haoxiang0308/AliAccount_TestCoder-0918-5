@@ -1,39 +1,22 @@
 ```
-# Compiled and build artifacts
-*.adb
-*.o
-*.obj
-*.class
-*.pyc
-__pycache__/
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Common compressed files
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -56,4 +39,7 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Script files (if they are temporary/build artifacts)
+*.sh
 ```
