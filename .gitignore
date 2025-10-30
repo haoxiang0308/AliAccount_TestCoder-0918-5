@@ -1,1 +1,30 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a single Python source file being added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+*.gpr
+*.cgpr
+*.ada
+*.ads
+*.adb
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
