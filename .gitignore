@@ -1,11 +1,74 @@
-(service-config-6b8f3d.yaml is a config file, so it should not be ignored)
+```
+# Compiled and build artifacts
+*.vcd
+*.vvp
+*.out
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.exe
 
-(service-config-6b8f3d.yaml is added, but it's a config file that should be version controlled, not ignored)
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+build/
+dist/
 
-(No build artifacts, dependencies, or temp files in the changes)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
-(Only a config file is added, which should be tracked)
+# Environment
+.env
+.env.local
+*.env.*
 
-(No ignores needed based on the rules)
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-(empty output)
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
