@@ -1,0 +1,1 @@
+Function AddRangeValues(inputRange As Range) As Double\n    Dim cell As Range\n    Dim result As Double\n    \n    result = 0\n    For Each cell In inputRange\n        If IsNumeric(cell.Value) And Not IsEmpty(cell.Value) Then\n            result = result + cell.Value\n        End If\n    Next cell\n    \n    AddRangeValues = result\nEnd Function
