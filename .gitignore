@@ -1,9 +1,4 @@
 ```
-# SQL query files - assuming this might be a generated or temporary file
-*.sql
-
-# However, since users_query.sql appears to be a source/config file,
-# and there are no build artifacts, dependencies, or temp files in the changes,
-# the optimal .gitignore is actually empty
-
+# Compiled and build artifacts
+*.ex
 ```
