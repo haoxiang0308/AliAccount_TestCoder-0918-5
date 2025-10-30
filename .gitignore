@@ -1,4 +1,11 @@
 ```
-# JSON data files
-*.json
+# PowerShell files
+*.ps1
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
