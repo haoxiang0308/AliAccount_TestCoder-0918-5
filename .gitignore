@@ -1,6 +1,3 @@
 ```
-*.tex
-*.aux
-*.log
-*.tmp
+*.json
 ```
