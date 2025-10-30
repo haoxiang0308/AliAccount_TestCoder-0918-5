@@ -1,20 +1,7 @@
 ```
-# Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.o
-*.obj
-*.out
-dist/
-build/
-# Dependencies
-.nimble/
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+
+# Sequence files
+sequence_*.txt
 ```
