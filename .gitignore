@@ -1,3 +1,26 @@
-The added file `8c3a0647a4e281fcd096abddae664200` appears to be a hash-named file without a clear extension or pattern that matches common ignore rules. Without more context about what type of file this is (whether it's a build artifact, temporary file, etc.), and given that it's a single file that doesn't clearly fall into any standard ignore category, no .gitignore rules need to be added.
+```
+# Terraform files
+*.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
 
-(empty — output nothing)
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
