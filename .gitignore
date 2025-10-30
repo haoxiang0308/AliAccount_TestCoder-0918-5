@@ -1,4 +1,43 @@
 ```
 # Compiled and build artifacts
-*.r
+*.vvp
+*.out
+*.bin
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Simulation and synthesis tools
+*.fst
+*.vcd
+*.vpd
+*.shm
+work/
+inca_libs/
+*.log
+*.txt
+
+# Dependencies and build directories
+build/
+dist/
+lib/
+obj/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
