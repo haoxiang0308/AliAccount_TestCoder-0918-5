@@ -1,0 +1,13 @@
+name: random_crystal_app
+version: 0.1.0
+
+dependencies:
+  # Add your dependencies here
+  # example:
+  # sqlite3:
+  #   github: crystal-lang/sqlite3.cr
+  #   version: "~> 0.20.0"
+
+targets:
+  random_crystal_app:
+    main: src/random_app_OvJf50.cr
