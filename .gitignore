@@ -1,1 +1,7 @@
-(random_numbers_program_1761576912.f90 is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Backup and temporary Makefiles
+*~
+*.bak
+*.tmp
+Makefile_*
+```
