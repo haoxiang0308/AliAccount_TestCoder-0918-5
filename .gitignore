@@ -1,1 +1,5 @@
-Nothing to output - the added file 'smummzmvzi.py' is a source code file and should not be ignored.
+```
+# Configuration files
+*.yml
+*.yaml
+```
