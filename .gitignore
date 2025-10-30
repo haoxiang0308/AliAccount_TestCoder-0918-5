@@ -2,79 +2,50 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.mex
 *.o
 *.obj
+*.out
 
 # Dependencies
-.venv/
 venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
+# System files
+.DS_Store
+Thumbs.db
+
 # Coverage
-.coverage
 coverage/
 htmlcov/
+.coverage
 
 # Python specific
+*.pyc
+__pycache__/
 *.pyo
 *.pyd
+.Python
 *.so
 *.egg-info/
 dist/
 build/
 *.egg
-*.whl
-.Python
-*.pot
 
-# Ruby specific
-*.gem
-*.rbc
-.bundle/
-.rbenv-*
-Gemfile.lock
-
-# Temp files
-*.tmp
-*.temp
-*~
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# MATLAB specific
+*.mat
+*.fig
+*.mex*
 ```
