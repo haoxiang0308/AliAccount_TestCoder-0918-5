@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files (`create_datetime_toml.py` and `ps9u69id7l.toml`) are source/config files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.fs
+```
