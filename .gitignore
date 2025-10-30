@@ -1,4 +1,8 @@
 ```
-*.tmp
-tmp.*
+# Configuration files
+*.yaml
+*.yml
+
+# Kubernetes related
+k8s-*.yaml
 ```
