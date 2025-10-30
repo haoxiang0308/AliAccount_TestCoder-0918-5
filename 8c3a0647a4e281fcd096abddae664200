@@ -1,0 +1,27 @@
+# Exemplo de Makefile com dependências entre alvos
+
+# Variáveis
+CC = gcc
+CFLAGS = -Wall -g
+TARGET = myprogram
+OBJECTS = main.o utils.o
+SOURCES = $(OBJECTS:.o=.c)
+
+# Alvo principal
+$(TARGET): $(OBJECTS)
+	$(CC) $(OBJECTS) -o $(TARGET)
+
+# Regras implícitas para compilar .c em .o
+%.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
+
+# Limpar arquivos objeto e executável
+clean:
+	rm -f $(OBJECTS) $(TARGET)
+
+# Recriar tudo
+rebuild: clean all
+
+all: $(TARGET)
+
+.PHONY: clean all rebuild
