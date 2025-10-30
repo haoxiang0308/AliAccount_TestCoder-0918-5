@@ -1,7 +1,4 @@
 ```
-# R-specific files
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
+# XML files
+*.xml
 ```
