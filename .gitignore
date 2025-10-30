@@ -1,25 +1,15 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.o.adb
-*.ali.adb
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Dependencies
-*.deps
-*.gpr
+# Docker and compose
+.dockerenv
+!docker-compose.yml
+!fed9b0093626117e.yml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Configuration files (preserve the added config)
+!*.yml
+!*.yaml
 ```
