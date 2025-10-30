@@ -1,8 +1,4 @@
-```yaml
-# Kubernetes manifests
-*.yaml
-*.yml
-
-# If this is specifically for nginx deployment, keep the added file
-# but ignore other generated/compiled files as needed
+```
+# Compiled and build artifacts
+*.r
 ```
