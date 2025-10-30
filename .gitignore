@@ -1,4 +1,4 @@
 ```
-# Temporary shell scripts
-*_*.sh
+# Compiled and build artifacts
+*.m
 ```
