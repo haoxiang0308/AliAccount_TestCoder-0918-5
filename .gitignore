@@ -1,22 +1,31 @@
 ```
-# Compiled and build artifacts
+# Compressed files
+*.tar.gz
+
+# Scala build artifacts
 *.class
 *.jar
-*.war
-*.aar
-build/
-# Dependencies
-.gradle/
-node_modules/
-# Logs and temp files
+*.scala_bak
+target/
+lib_managed/
+project/project/
 *.log
-*.tmp
-*.swp
-# Editors
+
+# Dependencies
+lib/
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 ```
