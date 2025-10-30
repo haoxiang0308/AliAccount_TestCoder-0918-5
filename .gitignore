@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+Nothing to output - the change list contains only a source file (.asm) which should not be ignored.
