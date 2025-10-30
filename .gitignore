@@ -1,1 +1,69 @@
-Nothing needs to be added to .gitignore since the only change is adding a Python source file (.py) which should not be ignored.
+```
+# Environment and config files
+.env
+.env.local
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors and IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Build and distribution
+dist/
+build/
+*.egg
+*.egg-info/
+*.so
+.libs/
+.deps/
+
+# System files
+.DS_Store
+Thumbs.db
+.directory
+*.nfs
+*~
+.DS_Store?
+ehthumbs.db
+Icon?
+Network Trash Folder
+Temporary Items
+Trashes
+*.DS_Store
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+apfs_snapshot_data
+```
