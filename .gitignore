@@ -1,4 +1,35 @@
 ```
-# Compiled files
-*.class
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.d.ts
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Build outputs
+dist/
+build/
+target/
+out/
 ```
