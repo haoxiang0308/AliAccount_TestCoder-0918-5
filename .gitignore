@@ -1,4 +1,1 @@
-```
-# Docker
-docker-compose-*.yml
-```
+Nothing should be ignored based on the provided file changes. The added file 'chef_file_resource_e2a1a1b75297f2a1.rb' is a source code file (.rb extension) which should not be ignored, and there are no build artifacts, dependencies, or temporary files in the changes.
