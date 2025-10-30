@@ -1,25 +1,44 @@
 ```
 # Compiled and build artifacts
-*.ji
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
-.julia/
-*.julia/
-julia-*/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# System files
+*.swp
+*~
 .DS_Store
 Thumbs.db
+
+# Build directories
+build/
+dist/
 ```
