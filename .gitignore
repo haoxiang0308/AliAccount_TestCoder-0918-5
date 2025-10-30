@@ -1,40 +1,7 @@
-```crystal
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.so
-*.dll
-*.exe
+```
+# HTML build artifacts or temporary files
+*.html
 
-# Dependencies
-lib/
-deps/
-.crystal/
-.sass-cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System
-.DS_Store
-Thumbs.db
+# If this is a single HTML file that might be generated, ignore it
+e8tryb7vkn.html
 ```
