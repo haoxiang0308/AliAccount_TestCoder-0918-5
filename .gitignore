@@ -1,20 +1,68 @@
 ```
-# Prolog/Logic programming
-*.pl
-*.prolog
-*.qlf
-*.lq
-*.P
-*.L
-*.pro
-*.ecl
-*.plg
-*.prologdb
-*.prolog_history
-*.prolog-ls
+# Configuration and inventory files are source files - no need to ignore
+# Only ignoring common Ansible-related artifacts if they exist
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python (if Python files exist in project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs
+.idea/
+.vscode/
 *.swp
 *.swo
-*~
+
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 ```
