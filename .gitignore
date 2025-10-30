@@ -1,1 +1,8 @@
-Nothing needs to be added to .gitignore since the only change is adding a Python source file (.py) which should not be ignored.
+```
+# Temporary files
+*.tmp
+temp_filename.txt
+
+# JSON files that appear to be temporary/config
+*.json
+```
