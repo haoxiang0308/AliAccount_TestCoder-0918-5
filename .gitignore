@@ -1,1 +1,208 @@
-Nothing needs to be added to .gitignore since the only change is adding a Python source file (.py) which should not be ignored.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py.class
+*.py.obj
+*.py.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+dist/
+target/
+out/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV/
+.env
+
+# Package managers
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.coverage.*
+.nyc_output/
+coverage/
+.junit/
+test-results/
+
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+*$pyc.*
+*$pyo.*
+*.so
+.Python
+*.py.bak
+*.py~backup*
+*.py~backup
+*.py~
+*.pyc~
+*.pyo~
+*.pyd~
+*.py.class~
+*.py.obj~
+*.py.out~
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+*.tar
+*.zip
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
+# Environment variables
+.env
+.env.local
+.env.*
+!.env.example
+!.env.sample
+!.env.local.example
+!.env.local.sample
+*.env
+*.env.*
+!.env.example
+!.env.sample
+!.env.local.example
+!.env.local.sample
+
+# Temporary files
+*.tmp
+*.temp
+*.temp.*
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+.\#*
+.\#*.*
+\#*#
+\#*#.tmp
+\#*#.temp
+\#*#.bak
+\#*#.backup
+
+# IDE specific
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.\#*
+.\#*.*
+\#*#
+\#*#.tmp
+\#*#.temp
+\#*#.bak
+\#*#.backup
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Images (do not ignore)
+# *.png
+# *.jpg
+# *.jpeg
+# *.bmp
+# *.gif
+# *.webm
+```
