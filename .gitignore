@@ -1,1 +1,33 @@
-Nothing to ignore - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files.
+```
+# VBA/Excel related files
+*.bas
+*.vba
+
+# Python build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
+```
