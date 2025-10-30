@@ -1,4 +1,7 @@
 ```
-*.cpp
-*.h
+# VBA files that might be temporary or generated
+*.vba
+# Temp files
+*.tmp
+*.temp
 ```
