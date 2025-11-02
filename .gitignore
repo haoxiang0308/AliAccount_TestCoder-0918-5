@@ -1,4 +1,3 @@
 ```
-# Configuration files
-*.hcl
+*.tmp
 ```
