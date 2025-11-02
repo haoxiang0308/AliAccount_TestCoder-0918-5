@@ -1,18 +1,4 @@
 ```
-# Web artifacts
-*.html
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# VBA specific
+*.vba
 ```
