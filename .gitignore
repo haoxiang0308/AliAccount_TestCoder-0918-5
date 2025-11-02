@@ -1,1 +1,49 @@
-Nothing should be ignored since the added file 'aiWhw5Eg9T.go' is a source code file (.go extension) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Database files
+*.db
+
+# Temporary files
+*.tmp
+temp_*
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+pip-log.txt
+pipenv.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+htmlcov/
+coverage/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+```
