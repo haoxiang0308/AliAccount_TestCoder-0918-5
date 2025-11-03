@@ -1,19 +1,11 @@
 ```
-# Database files
-*.db
+# Dependencies
+node_modules/
 
-# Temporary files
-*.tmp
-temp_*
-
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -23,27 +15,38 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-pip-log.txt
-pipenv.lock
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# OS
+# Build outputs
+dist/
+build/
+*.min.js
+*.min.css
+coverage/
+htmlcov/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Testing
+.pytest_cache/
 .coverage
-htmlcov/
-coverage/
+coverage.xml
 
-# Build artifacts
-dist/
-build/
+# Distribution / packaging
+*.tar.gz
+*.whl
+*.egg
 *.egg-info/
+
+# IDE
+*.swp
+*.swo
+*~
 ```
