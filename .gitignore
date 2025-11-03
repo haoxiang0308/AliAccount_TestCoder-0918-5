@@ -1,1 +1,5 @@
-Nothing to output - the change list contains only a source file (.ps1) and no build artifacts, dependencies, or temp files that need to be ignored.
+(postgres_connect_abc123.py is a source file, so no .gitignore rules needed)
+
+```python
+
+```
