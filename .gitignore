@@ -1,4 +1,1 @@
-```
-# Compiled files
-*.class
-```
+Nothing should be ignored based on the provided file changes. The added file `get_processes.ps1` is a PowerShell script file, which is source code and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
