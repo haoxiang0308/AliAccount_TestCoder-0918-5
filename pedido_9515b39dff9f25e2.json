@@ -1,0 +1,43 @@
+{
+  "pedido": {
+    "id": 87412,
+    "data": "2023-10-15",
+    "cliente": {
+      "id": 12345,
+      "nome": "Maria Silva",
+      "email": "maria.silva@email.com",
+      "endereco": {
+        "rua": "Rua das Flores",
+        "numero": 123,
+        "bairro": "Centro",
+        "cidade": "São Paulo",
+        "estado": "SP",
+        "cep": "01001-000"
+      }
+    },
+    "itens": [
+      {
+        "id": 5678,
+        "nome": "Notebook Dell Inspiron",
+        "quantidade": 1,
+        "preco_unitario": 3499.99,
+        "subtotal": 3499.99
+      },
+      {
+        "id": 9876,
+        "nome": "Mouse sem fio Logitech",
+        "quantidade": 2,
+        "preco_unitario": 129.90,
+        "subtotal": 259.80
+      }
+    ],
+    "total": 3759.79,
+    "status": "processando",
+    "pagamento": {
+      "metodo": "cartao_credito",
+      "parcelas": 3,
+      "autorizado": true,
+      "transacao_id": "TXN789456123"
+    }
+  }
+}
