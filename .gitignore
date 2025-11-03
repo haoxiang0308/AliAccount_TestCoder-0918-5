@@ -1,14 +1,1 @@
-```
-*.aux
-*.log
-*.out
-*.toc
-*.lof
-*.lot
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
-```
+Nothing needs to be added to .gitignore for this change list. The added file `greeting_widget_12345.dart` is a source code file that should be tracked in version control.
