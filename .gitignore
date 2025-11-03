@@ -1,1 +1,8 @@
-Nothing to output - the change list contains only a Dart source file (.dart) which should not be ignored.
+```
+# Temporary files
+*.tmp
+*.temp
+
+# JSON files that might be temporary/config
+*.json
+```
