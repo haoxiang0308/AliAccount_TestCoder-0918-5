@@ -1,10 +1,8 @@
 ```
-# Temporary and output files
-*.txt
-random_file_copy*
-random_output_*.txt
-
-# Build artifacts and generated files
+# Compiled and build artifacts
+*.ex
+*.pyc
+*.class
 *.o
 *.obj
 *.out
@@ -13,24 +11,41 @@ random_output_*.txt
 *.so
 *.a
 
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage reports
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
-*.coverage
+.coverage
 
 # Compressed files
 *.zip
@@ -51,4 +66,8 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
