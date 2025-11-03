@@ -1,1 +1,25 @@
-Nothing needs to be added to .gitignore for this change list. The file 'KU1CO5sqXn.jsx' is a source code file that should be tracked in version control.
+```
+# Generated from file changes
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.java
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.go
+*.thrift.csharp
+*.thrift.d
+*.thrift.lua
+*.thrift.ocaml
+*.thrift.delphi
+*.thrift.js
+*.thrift.st
+*.thrift.erl
+*.thrift.rs
+*.thrift.ts
+```
