@@ -1,9 +1,15 @@
 ```
-# SQL query files - assuming this might be a generated or temporary file
-*.sql
-
-# However, since users_query.sql appears to be a source/config file,
-# and there are no build artifacts, dependencies, or temp files in the changes,
-# the optimal .gitignore is actually empty
-
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
