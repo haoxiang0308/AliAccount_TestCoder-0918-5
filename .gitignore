@@ -1,21 +1,24 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
 
-# Environment files
+# Dependencies
+.zigmod/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Random temporary files
-random_name_*.txt
+# Editors
+.vscode/
+.idea/
+*.swp
 ```
