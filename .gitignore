@@ -1,1 +1,51 @@
-Nothing should be ignored based on the provided file changes. The only added file is a Swift source code file (`StringReverseExtension.swift`), which is a legitimate source file that should not be ignored.
+```
+# Temporary files
+*.tmp
+tmp.*
+
+# PHP specific
+*.php~
+*.php.bak
+*.php.swp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+vendor/
+composer.lock
+
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.out
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+```
