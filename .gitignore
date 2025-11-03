@@ -1,9 +1,7 @@
 ```
-# Configuration and deployment files
-*.yml
-*.yaml
+# Output files
+output_*.txt
 
-# Serverless framework
-.serverless/
-.sls/
+# Package files
+*.deb
 ```
