@@ -1,4 +1,60 @@
 ```
-# SQL query files are source code - don't ignore them
-# users_query.sql should be tracked in version control
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+libs/
+target/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+META-INF/
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
