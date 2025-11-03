@@ -1,43 +1,25 @@
-```
-# Compiled and build artifacts
-*.vvp
-*.out
-*.bin
-*.obj
-*.o
-*.a
-*.so
-*.dll
-*.exe
+```bash
+# Scripts
+*.sh
 
-# Simulation and synthesis tools
-*.fst
-*.vcd
-*.vpd
-*.shm
-work/
-inca_libs/
-*.log
-*.txt
-
-# Dependencies and build directories
-build/
-dist/
-lib/
-obj/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Backup files
+*~
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# OS generated files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
 ```
