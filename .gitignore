@@ -1,33 +1,31 @@
 ```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
+
 # Dependencies
-node_modules/
+octave-workspace
+*.mat
 
-# Logs
+# Logs and temp files
 *.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Package manager
-package-lock.json
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Temp files
 *.tmp
 *.swp
 
-# Tests
-*.tmp
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Build artifacts
-*.js.map
+# System files
+.DS_Store
+Thumbs.db
 ```
