@@ -1,5 +1,6 @@
 # Makefile for C++ project
 
+EXECUTABLE = my_program
 CXX = g++
 CXXFLAGS = -std=c++11 -Wall -Wextra -g
 SRCDIR = src
@@ -44,5 +45,10 @@ clean:
 	rm -f $(BINDIR)/*.o $(TARGET) $(TEST_TARGET)
 	@echo "Build artifacts cleaned."
 
+# Save executable name to random file
+random_name:
+	@echo "$(EXECUTABLE)" > random_name_$$(date +%s%N).txt
+	@echo "Executable name saved to random file"
+
 # Phony targets
-.PHONY: build test clean
+.PHONY: build test clean random_name
