@@ -1,1 +1,34 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a single Python source file being added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
+*.out
+*.o
+*.obj
+
+# Dependencies
+.dune/
+.opam/
+esy.lock/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.merlin
+```
