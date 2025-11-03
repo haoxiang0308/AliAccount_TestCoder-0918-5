@@ -1,0 +1,13 @@
+name: shard_example
+version: 0.1.0
+
+authors:
+  - Your Name <your.email@example.com>
+
+targets:
+  shard_example:
+    main: shard_example.cr
+
+crystal: ">= 1.0.0"
+
+license: MIT
