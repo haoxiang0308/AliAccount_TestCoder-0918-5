@@ -13,7 +13,7 @@ def generate_random_vba_filename():
 def copy_macro_to_random_file():
     """Copy the macro content to a randomly named .vba file"""
     # Read the original macro content
-    with open('/workspace/format_excel_macro.bas', 'r') as source_file:
+    with open('/workspace/format_macro.bas', 'r') as source_file:
         macro_content = source_file.read()
     
     # Generate a random filename
