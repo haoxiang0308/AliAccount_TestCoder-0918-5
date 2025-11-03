@@ -1,8 +1,10 @@
 ```
 # Temp files
 *.tmp
-*.html.tmp
-tmp.*
+temp_*
+
+# Perl specific
+*.pl~
 
 # Logs
 *.log
