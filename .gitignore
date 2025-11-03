@@ -1,8 +1,1 @@
-```
-# Configuration files
-*.yaml
-*.yml
-
-# Kubernetes related
-k8s-*.yaml
-```
+Nothing needs to be added to .gitignore for this change list. The file 'KU1CO5sqXn.jsx' is a source code file that should be tracked in version control.
