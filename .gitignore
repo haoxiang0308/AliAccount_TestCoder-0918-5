@@ -1,5 +1,23 @@
-(random_code_example.md is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Zig build artifacts and dependencies
+zig-linux-x86_64-0.13.0/
+zig_extracted/
+*.tar
+*.tar.xz
+*.zig
 
-```markdown
+# Dependencies and build directories
+zig-*/
+**/build/
+**/zig-cache/
 
+# Compressed archives
+*.tar
+*.tar.xz
+*.gz
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
 ```
