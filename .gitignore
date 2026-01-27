@@ -1,14 +1,4 @@
-```
-# Environment variables
-.env
-.env.local
-.env.*
-
-# Configuration backup/temp files
-*.ini~
-
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
+```toml
+# Configuration
+config.toml
 ```
