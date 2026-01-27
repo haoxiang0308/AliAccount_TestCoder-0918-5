@@ -1,28 +1,6 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
+# Project-specific ignores
+task_list.md
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+Wait, I need to reconsider this. The task_list.md appears to be a source/config file (markdown), not a build artifact or temporary file. According to rule #7, I should not ignore source code or config files unless they are clearly generated or sensitive. Since task_list.md was added as a regular file, it should not be in .gitignore.
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-```
+Output: (nothing)
