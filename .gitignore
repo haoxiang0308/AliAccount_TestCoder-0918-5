@@ -1,3 +1,4 @@
-```
-*.pp
+```toml
+# Configuration files
+*.toml
 ```
