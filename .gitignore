@@ -1,4 +1,25 @@
-```toml
-# Configuration
-config.toml
+```
+# PHP compiled files
+*.php~
+
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
