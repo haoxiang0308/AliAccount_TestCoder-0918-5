@@ -1,1 +1,13 @@
-Nothing needs to be ignored in this case. The added files are Lua source code files (.lua), which are source files that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Original rules preserved
+*.log
+```
