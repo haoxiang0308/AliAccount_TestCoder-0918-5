@@ -1,4 +1,7 @@
 ```
-# Backup files
-*.backup_*
+# Generated/backup files
+*.xml.bak
+*.backup
+*.bak
+app_config_*.xml
 ```
