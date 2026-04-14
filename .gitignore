@@ -1,3 +1,47 @@
 ```
-zig-cache/
+# Compiled and build artifacts
+*.vcd
+*.bin
+*.hex
+*.out
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+lib/
+deps/
+build/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
+
+# OS specific
+.DS_Store
+Thumbs.db
 ```
