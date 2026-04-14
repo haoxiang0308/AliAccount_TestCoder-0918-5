@@ -1,13 +1,4 @@
 ```
-# Environment files
-.env
-.env.local
-.env.*
-
-# Logs and temporary files
-*.log
-*.tmp
-
-# Original rules preserved
-*.log
+# Configuration files
+*.hcl
 ```
