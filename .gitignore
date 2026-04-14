@@ -1,9 +1,20 @@
-```
-# Compiled and build artifacts
-*.pl~
+```nim
+# Build artifacts
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.nims
+*.nimble
+nimcache/
+build/
+dist/
 
 # Dependencies
-# (no dependency directories detected in changes)
+.nimble/
+nimble-cache/
 
 # Logs and temp files
 *.log
@@ -18,8 +29,15 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Backup files
-*~
-\#*\#
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```
