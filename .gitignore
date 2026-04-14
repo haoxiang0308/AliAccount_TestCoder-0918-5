@@ -1,44 +1,23 @@
 # Compiled and binary files
-*.class
-*.pyc
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Build artifacts
-dist/
-build/
-coverage/
-htmlcov/
-.coverage
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
+*.swiftmodule
+*.swiftdoc
 *.swo
+*.swp
 *.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Dependencies
+Packages/
+.build/
+DerivedData/
+
+# Environment
 .env
 .env.local
 *.env.*
 
 # Logs
 *.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
