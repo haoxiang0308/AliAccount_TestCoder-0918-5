@@ -1,4 +1,1 @@
-```
-# Compiled files
-*.pp
-```
+Nothing should be ignored since only a Java source file (.java) was added, which is a source code file that should be tracked in version control.
